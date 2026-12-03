@@ -1,6 +1,6 @@
-summary = "Early Access: Blood Magic on Sunrise. Sacrifice, the Blood Altar, sigils, rituals, demon will, alchemy and Living Armour."
+summary = "First public alpha: Blood Magic on Sunrise. Sacrifice, the Blood Altar, sigils, rituals, demon will, alchemy and Living Armour."
 description = """
-**Early Access.** Most of Blood Magic is here and playable; the gaps are listed below and will close in later updates.
+**First public alpha.** Built for Sunrise Dev 814d486 (Minecraft Java 26.3). The port has the playable systems below and several known gaps.
 
 A port of [Blood Magic](https://github.com/WayofTime/BloodMagic) by WayofTime and contributors to [Sunrise](https://playsunrise.net) (Minecraft Java 26.3). One native mod on Sunrise's mod API: the code is a rewrite, checked against the original 1.20.1 release; the textures, models, sounds, recipes, language files and guide text are the original mod's ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). See `NOTICE` for credits and changes.
 
@@ -16,8 +16,9 @@ What it has:
 - Item routing (nodes, the Node Router, exact, tag, mod and enchantment filters), the Teleposer, the demon dungeon's decorative blocks, the Weak and Strong Tau.
 - The HUD (altar and incense readouts, the Holding sigil's bar) and, with the `guideme` library, the W guide (Blood Magic's book as 200+ short pages).
 
-Known gaps (Early Access; an update is coming):
+Known gaps in this alpha:
 
+- The Blood Altar comparator stayed unpowered with bloodstone beneath the altar in testing.
 - The demon dungeons and meteors aren't generated; the dungeon, meteor and crafting rituals aren't ported.
 - Routing's composite filter and the beams drawn between linked nodes aren't in yet.
 - Living Armour: the trainer, the Elytra upgrade and the jump bonuses aren't in yet.
@@ -33,4 +34,4 @@ categories = ["magic"]
 
 [[screenshots]]
 path = "page/blood-altar.png"
-caption = "A Blank Slate above the Blood Altar after crafting."
+caption = "A Blank Slate floating over a filled Blood Altar after crafting, captured on Sunrise Dev 814d486."

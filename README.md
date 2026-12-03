@@ -1,10 +1,20 @@
 # Blood Magic for Sunrise
 
-Blood Magic: Alchemical Wizardry 3.3.8 (WayofTime, CC BY 4.0; branch 1.20.1 of github.com/WayofTime/BloodMagic) as a
-native Sunrise mod: Hooks, Parts and capabilities only, no mixins. It follows the Java mod class by class, with its
-numbers (the casts and float maths of BloodAltar included). Attribution and the changes made: `NOTICE`.
+Blood Magic: Alchemical Wizardry is a native mod for **Sunrise Dev `814d486`** (Minecraft Java 26.3). This is the first public alpha, version `3.3.8-alpha.1`.
 
-Pinned to a local developer build of Sunrise main (d11b3b9d8d, rollup 257; pin `0d6c8474`, see `MOVE-TO-MAIN.md`). Milestone 1 of the port; nothing is claimed or published.
+![A Blank Slate floating above the red basin of a filled Blood Altar](page/blood-altar.png)
+
+*Captured during alpha testing on Sunrise Dev `814d486`.*
+
+The alpha includes the Blood Altar, Soul Network, sigils, alchemy, demon will, rituals, item routing, and Living Armour. The in-game guide is available with the optional GuideME library.
+
+The bloodstone comparator stayed unpowered in testing. In a scene with 18 ticking Blood Magic blocks, the two paired runs averaged about **0.104 ms** added client CPU time per frame and **0.160 ms** added block-entity time per server tick. See the [alpha notes](CHANGELOG.md) for measured results and feature gaps.
+
+[Gallery](https://joeypc6.github.io/BloodMagic-Sunrise/) ? [Credits and changes](NOTICE) ? [CC BY 4.0](LICENSE)
+
+## Development reference
+
+The milestone notes below describe the implementation history.
 
 ## Layout
 
