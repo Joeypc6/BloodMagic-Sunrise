@@ -26,7 +26,11 @@ Known gaps (Early Access; an update is coming):
 - The Lava Crystal isn't a furnace fuel (Sunrise has no fuel hook yet).
 - No JEI integration yet; no `/bloodmagic` commands; the config file's values are the defaults, compiled in.
 
-Performance (measured on Sunrise, 18 ticking Blood Magic blocks beside the player): PERF_LINE
+Performance on Sunrise Dev 814d486 with 18 ticking Blood Magic blocks: two paired runs averaged about 0.104 ms added client CPU time per frame and 0.160 ms added block-entity time per server tick. Both averages exceeded the 0.1 ms targets in this scene.
 """
 authors = ["Sunrise port: Joeypc6", "WayofTime"]
 categories = ["magic"]
+
+[[screenshots]]
+path = "page/blood-altar.png"
+caption = "A Blank Slate above the Blood Altar after crafting."

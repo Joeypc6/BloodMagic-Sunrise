@@ -38,3 +38,32 @@ After: (pending)
 ## Known gaps
 
 See README "Not done yet".
+
+## Sunrise Dev 814d486 candidate (2026-12-03)
+
+Source commit: `628b3430df87ec4c2ece0f446a13a95636edaa91`. Benchmark package SHA-256:
+`55a6ba734523c537492bf59bfed5c90907ec01796634a2ce1b132df25bda67a5`.
+
+Two 20-second Windows AB/BA pairs with 18 Blood Magic blocks and matching stone stand-ins.
+
+| Run | Client CPU ms/frame | Client CPU p99 | Server block-entity ms/tick |
+|---|---:|---:|---:|
+| Baseline 1 | 0.785 | 1.784 | 0.033 |
+| Candidate 1 | 0.875 | 1.881 | 0.195 |
+| Candidate 2 | 0.854 | 1.908 | 0.190 |
+| Baseline 2 | 0.738 | 1.651 | 0.032 |
+| Candidate 2 with its blocks removed | 1.526 | 2.392 | 0.036 |
+
+The mean paired deltas were +0.1035 ms of client CPU per frame and +0.160 ms per server tick in block entities.
+The cleared control independently puts the second scene's block-entity cost at +0.154 ms/tick. The active ARC capture
+recorded 0.309 ms/tick in block entities and a maximum client CPU frame of 8.442 ms. The active capture lacked a
+matched baseline for hitch attribution, and Windows recorded server spans without stack samples.
+
+The public launcher built the candidate but omitted the built-in Controllers, Video Plus, and GeckoLib folders.
+A private copy with the matching Dev built-in content restored ran with the same Blood Magic DLL. The public baseline
+reported two content mods while that native copy reported four, so the client comparison also includes differences in
+the build's content environment.
+
+Altar crafting and rendering, LP and orb binding across save/reload, Full Spring activation, redstone pause/resume and
+structure break, exact-filter routing, and ARC processing/reload passed. The comparator remained unpowered with
+bloodstone beneath the altar in both orientations tested. Comparator mode verification remains open.
