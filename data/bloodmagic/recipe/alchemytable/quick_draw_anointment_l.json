@@ -1,0 +1,15 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "bloodmagic:quick_draw_anointment",
+    "bloodmagic:tauoil",
+    "#c:strings",
+    "minecraft:spectral_arrow"
+  ],
+  "output": {
+    "id": "bloodmagic:quick_draw_anointment_l"
+  },
+  "syphon": 1000,
+  "ticks": 100,
+  "upgradeLevel": 3
+}

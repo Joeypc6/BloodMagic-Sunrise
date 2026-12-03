@@ -1,0 +1,15 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "bloodmagic:bow_velocity_anointment",
+    "bloodmagic:strong_tau",
+    "#c:nuggets/gold",
+    "minecraft:bow"
+  ],
+  "output": {
+    "id": "bloodmagic:bow_velocity_anointment_2"
+  },
+  "syphon": 1000,
+  "ticks": 100,
+  "upgradeLevel": 3
+}

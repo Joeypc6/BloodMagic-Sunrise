@@ -1,0 +1,9 @@
+{
+  "type": "bloodmagic:array",
+  "texture": "bloodmagic:textures/models/alchemyarrays/bouncearray.png",
+  "baseinput": "#c:slimeballs",
+  "addedinput": "#c:dusts/redstone",
+  "output": {
+    "id": "minecraft:bedrock"
+  }
+}

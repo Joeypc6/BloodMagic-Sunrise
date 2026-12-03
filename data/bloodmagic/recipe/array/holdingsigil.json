@@ -1,0 +1,9 @@
+{
+  "type": "bloodmagic:array",
+  "texture": "bloodmagic:textures/models/alchemyarrays/sightsigil.png",
+  "baseinput": "bloodmagic:reagentholding",
+  "addedinput": "bloodmagic:infusedslate",
+  "output": {
+    "id": "bloodmagic:sigilofholding"
+  }
+}

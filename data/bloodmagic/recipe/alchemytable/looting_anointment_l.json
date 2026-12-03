@@ -1,0 +1,15 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "bloodmagic:looting_anointment",
+    "bloodmagic:tauoil",
+    "#c:gems/lapis",
+    "#c:bones"
+  ],
+  "output": {
+    "id": "bloodmagic:looting_anointment_l"
+  },
+  "syphon": 1000,
+  "ticks": 100,
+  "upgradeLevel": 3
+}

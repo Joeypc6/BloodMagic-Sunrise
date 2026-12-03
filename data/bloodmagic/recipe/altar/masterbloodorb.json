@@ -1,0 +1,11 @@
+{
+  "type": "bloodmagic:altar",
+  "input": "bloodmagic:weakbloodshard",
+  "output": {
+    "id": "bloodmagic:masterbloodorb"
+  },
+  "upgradeLevel": 3,
+  "altarSyphon": 40000,
+  "consumptionRate": 30,
+  "drainRate": 50
+}

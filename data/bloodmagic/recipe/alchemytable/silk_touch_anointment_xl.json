@@ -1,0 +1,16 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "bloodmagic:silk_touch_anointment",
+    "bloodmagic:tauoil",
+    "minecraft:cobweb",
+    "bloodmagic:sand_hellforged",
+    "minecraft:amethyst_shard"
+  ],
+  "output": {
+    "id": "bloodmagic:silk_touch_anointment_xl"
+  },
+  "syphon": 2000,
+  "ticks": 100,
+  "upgradeLevel": 4
+}

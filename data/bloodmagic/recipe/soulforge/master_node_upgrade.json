@@ -1,0 +1,12 @@
+{
+  "type": "bloodmagic:soulforge",
+  "input0": "#c:ingots/iron",
+  "input1": "#c:ingots/iron",
+  "input2": "#c:glass_blocks",
+  "input3": "#c:storage_blocks/lapis",
+  "output": {
+    "id": "bloodmagic:mastercore"
+  },
+  "minimumDrain": 400.0,
+  "drain": 50.0
+}

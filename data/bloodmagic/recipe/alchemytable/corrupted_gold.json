@@ -1,0 +1,14 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "#bloodmagic:fragments/gold",
+    "bloodmagic:corrupted_dust"
+  ],
+  "output": {
+    "id": "bloodmagic:goldgravel",
+    "count": 2
+  },
+  "syphon": 300,
+  "ticks": 50,
+  "upgradeLevel": 3
+}

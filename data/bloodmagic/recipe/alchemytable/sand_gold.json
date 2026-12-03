@@ -1,0 +1,14 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "#c:ores/gold",
+    "#bloodmagic:arc/cuttingfluid"
+  ],
+  "output": {
+    "id": "bloodmagic:goldsand",
+    "count": 2
+  },
+  "syphon": 400,
+  "ticks": 200,
+  "upgradeLevel": 1
+}

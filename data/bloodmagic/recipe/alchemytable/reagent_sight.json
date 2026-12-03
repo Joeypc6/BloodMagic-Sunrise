@@ -1,0 +1,15 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "#c:dusts/glowstone",
+    "#c:glass_blocks",
+    "#c:glass_blocks",
+    "bloodmagic:divinationsigil"
+  ],
+  "output": {
+    "id": "bloodmagic:reagentsight"
+  },
+  "syphon": 500,
+  "ticks": 200,
+  "upgradeLevel": 1
+}

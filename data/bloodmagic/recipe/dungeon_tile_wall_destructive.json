@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "bloodmagic:dungeon_tile_destructive"
+  },
+  "result": {
+    "id": "bloodmagic:dungeon_tile_wall_destructive",
+    "count": 6
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "bloodmagic:smelting_anointment",
+    "bloodmagic:tauoil",
+    "minecraft:furnace",
+    [
+      "minecraft:charcoal",
+      "minecraft:coal"
+    ]
+  ],
+  "output": {
+    "id": "bloodmagic:smelting_anointment_l"
+  },
+  "syphon": 1000,
+  "ticks": 100,
+  "upgradeLevel": 3
+}

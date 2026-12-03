@@ -1,0 +1,14 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "property": "bloodmagic:active",
+    "on_true": {
+      "type": "minecraft:model",
+      "model": "bloodmagic:item/variants/growthsigil_activated"
+    },
+    "on_false": {
+      "type": "minecraft:model",
+      "model": "bloodmagic:item/variants/growthsigil_deactivated"
+    }
+  }
+}

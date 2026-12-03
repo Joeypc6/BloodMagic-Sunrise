@@ -1,0 +1,11 @@
+{
+  "type": "bloodmagic:arc",
+  "input": "#c:ingots/hellforged",
+  "inputsize": 1,
+  "tool": "#bloodmagic:arc/explosive",
+  "output": {
+    "id": "bloodmagic:sand_hellforged"
+  },
+  "consumeingredient": false,
+  "addedoutput": []
+}

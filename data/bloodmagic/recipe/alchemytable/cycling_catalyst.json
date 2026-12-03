@@ -1,0 +1,16 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "bloodmagic:simplecatalyst",
+    "#c:gems/lapis",
+    "#c:gems/lapis",
+    "#c:dyes/green",
+    "#c:sands"
+  ],
+  "output": {
+    "id": "bloodmagic:cyclingcatalyst"
+  },
+  "syphon": 1000,
+  "ticks": 100,
+  "upgradeLevel": 2
+}

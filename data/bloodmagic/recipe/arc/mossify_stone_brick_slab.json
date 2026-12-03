@@ -1,0 +1,15 @@
+{
+  "type": "bloodmagic:arc",
+  "input": "minecraft:stone_brick_slab",
+  "inputsize": 1,
+  "tool": "#bloodmagic:arc/hydrate",
+  "output": {
+    "id": "minecraft:mossy_stone_brick_slab"
+  },
+  "consumeingredient": false,
+  "addedoutput": [],
+  "inputFluid": {
+    "fluid": "minecraft:water",
+    "amount": 200
+  }
+}

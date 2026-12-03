@@ -1,0 +1,19 @@
+{
+  "type": "bloodmagic:arc",
+  "input": "#c:raw_materials/iron",
+  "inputsize": 1,
+  "tool": "#bloodmagic:arc/cuttingfluid",
+  "output": {
+    "id": "bloodmagic:ironsand"
+  },
+  "consumeingredient": false,
+  "addedoutput": [
+    {
+      "output": {
+        "id": "bloodmagic:ironsand"
+      },
+      "chance": 0.17,
+      "mainchance": 0.33
+    }
+  ]
+}

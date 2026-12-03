@@ -1,0 +1,13 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "bloodmagic:lavasigil",
+    "minecraft:bucket"
+  ],
+  "output": {
+    "id": "minecraft:lava_bucket"
+  },
+  "syphon": 1000,
+  "ticks": 100,
+  "upgradeLevel": 1
+}

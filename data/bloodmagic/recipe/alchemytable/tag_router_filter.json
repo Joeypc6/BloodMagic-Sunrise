@@ -1,0 +1,15 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "bloodmagic:componentframeparts",
+    "#c:ingots",
+    "#c:dusts/redstone",
+    "minecraft:clay_ball"
+  ],
+  "output": {
+    "id": "bloodmagic:itemrouterfilteroredict"
+  },
+  "syphon": 500,
+  "ticks": 100,
+  "upgradeLevel": 3
+}

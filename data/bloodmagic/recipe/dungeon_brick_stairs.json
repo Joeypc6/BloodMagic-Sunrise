@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": "bloodmagic:dungeon_brick1"
+  },
+  "result": {
+    "id": "bloodmagic:dungeon_brick_stairs",
+    "count": 4
+  }
+}

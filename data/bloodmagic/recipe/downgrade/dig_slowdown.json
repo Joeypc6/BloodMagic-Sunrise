@@ -1,0 +1,5 @@
+{
+  "type": "bloodmagic:livingdowngrade",
+  "input": "minecraft:stone_pickaxe",
+  "resource": "bloodmagic:dig_slowdown"
+}

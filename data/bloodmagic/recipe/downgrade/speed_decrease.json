@@ -1,0 +1,5 @@
+{
+  "type": "bloodmagic:livingdowngrade",
+  "input": "minecraft:soul_sand",
+  "resource": "bloodmagic:speed_decrease"
+}

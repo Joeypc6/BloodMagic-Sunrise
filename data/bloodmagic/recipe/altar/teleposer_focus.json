@@ -1,0 +1,11 @@
+{
+  "type": "bloodmagic:altar",
+  "input": "#c:ender_pearls",
+  "output": {
+    "id": "bloodmagic:teleposerfocus"
+  },
+  "upgradeLevel": 3,
+  "altarSyphon": 2000,
+  "consumptionRate": 10,
+  "drainRate": 10
+}

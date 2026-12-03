@@ -1,0 +1,16 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "bloodmagic:holy_water_anointment",
+    "bloodmagic:tauoil",
+    "minecraft:glistering_melon_slice",
+    "bloodmagic:sand_hellforged",
+    "minecraft:amethyst_shard"
+  ],
+  "output": {
+    "id": "bloodmagic:holy_water_anointment_xl"
+  },
+  "syphon": 2000,
+  "ticks": 100,
+  "upgradeLevel": 4
+}

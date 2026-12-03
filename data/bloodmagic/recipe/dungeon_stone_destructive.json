@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "sss",
+    "scs",
+    "sss"
+  ],
+  "key": {
+    "c": "bloodmagic:destructivecrystal",
+    "s": "minecraft:stone"
+  },
+  "result": {
+    "id": "bloodmagic:dungeon_stone_destructive",
+    "count": 64
+  }
+}

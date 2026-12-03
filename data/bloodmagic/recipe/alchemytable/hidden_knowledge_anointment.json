@@ -1,0 +1,15 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "bloodmagic:slate_vial",
+    "#c:crops/nether_wart",
+    "minecraft:glass_bottle",
+    "minecraft:enchanted_book"
+  ],
+  "output": {
+    "id": "bloodmagic:hidden_knowledge_anointment"
+  },
+  "syphon": 500,
+  "ticks": 100,
+  "upgradeLevel": 1
+}

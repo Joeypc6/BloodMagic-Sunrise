@@ -1,0 +1,16 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "bloodmagic:fortune_anointment",
+    "bloodmagic:strong_tau",
+    "bloodmagic:sand_hellforged",
+    "minecraft:glow_berries",
+    "#c:dusts/coal"
+  ],
+  "output": {
+    "id": "bloodmagic:fortune_anointment_3"
+  },
+  "syphon": 2000,
+  "ticks": 100,
+  "upgradeLevel": 4
+}

@@ -1,0 +1,12 @@
+{
+  "type": "bloodmagic:soulforge",
+  "input0": "bloodmagic:defaultcrystal",
+  "input1": "bloodmagic:defaultcrystal",
+  "input2": "bloodmagic:defaultcrystal",
+  "input3": "bloodmagic:defaultcrystal",
+  "output": {
+    "id": "bloodmagic:rawdemoncrystal"
+  },
+  "minimumDrain": 1200.0,
+  "drain": 100.0
+}

@@ -1,0 +1,18 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "bloodmagic:slate_vial",
+    "#c:crops/nether_wart",
+    "minecraft:furnace",
+    [
+      "minecraft:charcoal",
+      "minecraft:coal"
+    ]
+  ],
+  "output": {
+    "id": "bloodmagic:smelting_anointment"
+  },
+  "syphon": 500,
+  "ticks": 100,
+  "upgradeLevel": 1
+}

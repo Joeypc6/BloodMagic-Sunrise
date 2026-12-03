@@ -1,0 +1,9 @@
+{
+  "type": "bloodmagic:array",
+  "texture": "bloodmagic:textures/models/alchemyarrays/stupidarray.png",
+  "baseinput": "bloodmagic:reagentfrost",
+  "addedinput": "bloodmagic:infusedslate",
+  "output": {
+    "id": "bloodmagic:icesigil"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " S ",
+    "tdt",
+    " S "
+  ],
+  "key": {
+    "S": "bloodmagic:demonslate",
+    "d": "bloodmagic:ritualdiviner",
+    "t": "bloodmagic:duskscribetool"
+  },
+  "result": {
+    "id": "bloodmagic:ritualdivinerdusk"
+  }
+}

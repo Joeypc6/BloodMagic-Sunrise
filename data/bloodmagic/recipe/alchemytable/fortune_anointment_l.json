@@ -1,0 +1,15 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "bloodmagic:fortune_anointment",
+    "bloodmagic:tauoil",
+    "#c:dusts/redstone",
+    "#c:dusts/coal"
+  ],
+  "output": {
+    "id": "bloodmagic:fortune_anointment_l"
+  },
+  "syphon": 1000,
+  "ticks": 100,
+  "upgradeLevel": 3
+}

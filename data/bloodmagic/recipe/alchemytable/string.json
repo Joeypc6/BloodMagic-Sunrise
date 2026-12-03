@@ -1,0 +1,14 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "#minecraft:wool",
+    "minecraft:flint"
+  ],
+  "output": {
+    "id": "minecraft:string",
+    "count": 4
+  },
+  "syphon": 100,
+  "ticks": 100,
+  "upgradeLevel": 0
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "i i",
+    "sSs",
+    "sos"
+  ],
+  "key": {
+    "S": "bloodmagic:blankslate",
+    "i": "#c:ingots/iron",
+    "o": "#c:storage_blocks/iron",
+    "s": "#c:stones"
+  },
+  "result": {
+    "id": "bloodmagic:soulforge"
+  }
+}

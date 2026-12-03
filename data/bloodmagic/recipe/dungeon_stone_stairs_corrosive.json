@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": "bloodmagic:dungeon_stone_corrosive"
+  },
+  "result": {
+    "id": "bloodmagic:dungeon_stone_stairs_corrosive",
+    "count": 4
+  }
+}

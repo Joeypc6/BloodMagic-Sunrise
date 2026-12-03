@@ -1,0 +1,20 @@
+{
+  "type": "bloodmagic:arc",
+  "input": "#c:ores/iron",
+  "inputsize": 1,
+  "tool": "#bloodmagic:arc/explosive",
+  "output": {
+    "id": "bloodmagic:ironfragment",
+    "count": 4
+  },
+  "consumeingredient": false,
+  "addedoutput": [
+    {
+      "output": {
+        "id": "bloodmagic:ironfragment"
+      },
+      "chance": 0.5,
+      "mainchance": 0.0
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "bloodmagic:slate_vial",
+    "#c:crops/nether_wart",
+    "#c:ingots/iron",
+    "minecraft:bow"
+  ],
+  "output": {
+    "id": "bloodmagic:bow_power_anointment"
+  },
+  "syphon": 500,
+  "ticks": 100,
+  "upgradeLevel": 1
+}

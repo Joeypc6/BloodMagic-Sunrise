@@ -1,0 +1,28 @@
+{
+  "template": "minecraft:stone",
+  "item": false,
+  "properties": {
+    "hardness": 1.0,
+    "explosion_resistance": 0.0,
+    "sounds": "minecraft:stone",
+    "requires_tool": false,
+    "occludes": false,
+    "render_shape": "ENTITYBLOCK_ANIMATED",
+    "ignited_by_lava": true
+  },
+  "shapes": {
+    "default": [
+      [
+        0.0625,
+        0,
+        0.0625,
+        0.9375,
+        0.0625,
+        0.9375
+      ]
+    ]
+  },
+  "collision_shapes": {
+    "default": []
+  }
+}

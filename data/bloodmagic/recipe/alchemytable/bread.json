@@ -1,0 +1,13 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "#c:crops/wheat",
+    "minecraft:sugar"
+  ],
+  "output": {
+    "id": "minecraft:bread"
+  },
+  "syphon": 100,
+  "ticks": 100,
+  "upgradeLevel": 1
+}

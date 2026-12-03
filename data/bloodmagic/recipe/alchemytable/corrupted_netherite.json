@@ -1,0 +1,16 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "#bloodmagic:fragments/netherite_scrap",
+    "bloodmagic:corrupted_dust",
+    "bloodmagic:corrupted_dust",
+    "bloodmagic:corrupted_dust"
+  ],
+  "output": {
+    "id": "bloodmagic:gravel_netherite_scrap",
+    "count": 2
+  },
+  "syphon": 1000,
+  "ticks": 50,
+  "upgradeLevel": 3
+}

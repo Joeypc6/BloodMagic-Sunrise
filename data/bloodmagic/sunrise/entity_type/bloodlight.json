@@ -1,0 +1,5 @@
+{
+  "template": "minecraft:snowball",
+  "item": "bloodmagic:reagentbloodlight",
+  "damage": 0.0
+}

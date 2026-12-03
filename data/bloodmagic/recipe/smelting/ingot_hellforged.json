@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": "#c:dusts/hellforged",
+  "result": {
+    "id": "bloodmagic:ingot_hellforged"
+  },
+  "experience": 0.0,
+  "cookingtime": 200
+}

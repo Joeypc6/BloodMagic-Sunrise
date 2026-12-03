@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " D ",
+    "DSD",
+    " D "
+  ],
+  "key": {
+    "D": "#c:dusts/glowstone",
+    "S": "bloodmagic:dungeon_stone_vengeful"
+  },
+  "result": {
+    "id": "bloodmagic:dungeon_eye_vengeful"
+  }
+}

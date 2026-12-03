@@ -1,0 +1,13 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "bloodmagic:watersigil",
+    "minecraft:bucket"
+  ],
+  "output": {
+    "id": "minecraft:water_bucket"
+  },
+  "syphon": 300,
+  "ticks": 60,
+  "upgradeLevel": 1
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "asa",
+    "aoa",
+    "aaa"
+  ],
+  "key": {
+    "a": "#c:stones",
+    "o": {
+      "neoforge:ingredient_type": "bloodmagic:bloodorb",
+      "orb_tier": 1
+    },
+    "s": "bloodmagic:blankslate"
+  },
+  "result": {
+    "id": "bloodmagic:blankrune"
+  }
+}

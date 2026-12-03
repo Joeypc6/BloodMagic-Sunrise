@@ -1,0 +1,15 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "bloodmagic:teleposer",
+    "#c:ingots/gold",
+    "minecraft:ender_pearl",
+    "minecraft:chorus_fruit"
+  ],
+  "output": {
+    "id": "bloodmagic:reagentteleposition"
+  },
+  "syphon": 10000,
+  "ticks": 200,
+  "upgradeLevel": 4
+}

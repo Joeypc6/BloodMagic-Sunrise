@@ -1,0 +1,7 @@
+{
+  "sprite": "bloodmagic:block/lifeessencestill",
+  "viscosity": 1000,
+  "world": {
+    "source_conversion": false
+  }
+}

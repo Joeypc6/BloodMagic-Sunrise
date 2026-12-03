@@ -1,0 +1,26 @@
+{
+  "type": "bloodmagic:arc",
+  "input": "#bloodmagic:fragments/netherite_scrap",
+  "inputsize": 1,
+  "tool": "#bloodmagic:arc/resonator",
+  "output": {
+    "id": "bloodmagic:gravel_netherite_scrap"
+  },
+  "consumeingredient": false,
+  "addedoutput": [
+    {
+      "output": {
+        "id": "bloodmagic:corrupted_tinydust"
+      },
+      "chance": 0.5,
+      "mainchance": 0.0
+    },
+    {
+      "output": {
+        "id": "bloodmagic:corrupted_tinydust"
+      },
+      "chance": 0.5,
+      "mainchance": 0.0
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "minecraft:gravel",
+    "minecraft:flint"
+  ],
+  "output": {
+    "id": "minecraft:flint",
+    "count": 2
+  },
+  "syphon": 50,
+  "ticks": 20,
+  "upgradeLevel": 0
+}

@@ -1,0 +1,13 @@
+{
+  "type": "bloodmagic:soulforge",
+  "input0": "#c:cobblestones",
+  "input1": "minecraft:charcoal",
+  "input2": "#minecraft:mushroom_hyphae",
+  "input3": "#c:mushrooms",
+  "output": {
+    "id": "bloodmagic:fungal_charge",
+    "count": 8
+  },
+  "minimumDrain": 10.0,
+  "drain": 0.5
+}

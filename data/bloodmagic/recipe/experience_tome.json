@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ses",
+    "lbl",
+    "gog"
+  ],
+  "key": {
+    "b": "minecraft:enchanted_book",
+    "e": "#c:storage_blocks/lapis",
+    "g": "#c:ingots/gold",
+    "l": "bloodmagic:infusedslate",
+    "o": {
+      "neoforge:ingredient_type": "bloodmagic:bloodorb",
+      "orb_tier": 3
+    },
+    "s": "#c:strings"
+  },
+  "result": {
+    "id": "bloodmagic:experiencebook"
+  }
+}

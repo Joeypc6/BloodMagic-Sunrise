@@ -1,0 +1,11 @@
+{
+  "type": "bloodmagic:arc",
+  "input": "#c:ingots/gold",
+  "inputsize": 1,
+  "tool": "#bloodmagic:arc/explosive",
+  "output": {
+    "id": "bloodmagic:goldsand"
+  },
+  "consumeingredient": false,
+  "addedoutput": []
+}

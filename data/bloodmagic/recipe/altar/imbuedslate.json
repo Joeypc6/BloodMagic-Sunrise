@@ -1,0 +1,11 @@
+{
+  "type": "bloodmagic:altar",
+  "input": "bloodmagic:reinforcedslate",
+  "output": {
+    "id": "bloodmagic:infusedslate"
+  },
+  "upgradeLevel": 2,
+  "altarSyphon": 5000,
+  "consumptionRate": 15,
+  "drainRate": 10
+}

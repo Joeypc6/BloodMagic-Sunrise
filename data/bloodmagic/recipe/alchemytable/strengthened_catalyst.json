@@ -1,0 +1,15 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "bloodmagic:simplecatalyst",
+    "#c:dusts/copper",
+    "minecraft:glow_berries",
+    "minecraft:cobbled_deepslate"
+  ],
+  "output": {
+    "id": "bloodmagic:strengthenedcatalyst"
+  },
+  "syphon": 1000,
+  "ticks": 100,
+  "upgradeLevel": 4
+}

@@ -1,0 +1,9 @@
+{
+  "type": "bloodmagic:array",
+  "texture": "bloodmagic:textures/models/alchemyarrays/magnetismsigil.png",
+  "baseinput": "bloodmagic:reagentmagnetism",
+  "addedinput": "bloodmagic:infusedslate",
+  "output": {
+    "id": "bloodmagic:sigilofmagnetism"
+  }
+}

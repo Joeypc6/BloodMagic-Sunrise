@@ -1,0 +1,5 @@
+{
+  "type": "bloodmagic:livingdowngrade",
+  "input": "minecraft:rotten_flesh",
+  "resource": "bloodmagic:battle_hungry"
+}

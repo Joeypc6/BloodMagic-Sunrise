@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "s s",
+    "shs",
+    "coc"
+  ],
+  "key": {
+    "c": "#c:cobblestones",
+    "h": "minecraft:charcoal",
+    "o": {
+      "neoforge:ingredient_type": "bloodmagic:bloodorb",
+      "orb_tier": 1
+    },
+    "s": "#c:stones"
+  },
+  "result": {
+    "id": "bloodmagic:incensealtar"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "bloodmagic:hidden_knowledge_anointment",
+    "bloodmagic:strong_tau",
+    "minecraft:glass_bottle",
+    "minecraft:enchanted_book"
+  ],
+  "output": {
+    "id": "bloodmagic:hidden_knowledge_anointment_2"
+  },
+  "syphon": 1000,
+  "ticks": 100,
+  "upgradeLevel": 3
+}

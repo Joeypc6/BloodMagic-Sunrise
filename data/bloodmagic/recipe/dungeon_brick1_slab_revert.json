@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "s",
+    "s"
+  ],
+  "key": {
+    "s": "bloodmagic:dungeon_brick1_slab"
+  },
+  "result": {
+    "id": "bloodmagic:dungeon_brick1"
+  }
+}

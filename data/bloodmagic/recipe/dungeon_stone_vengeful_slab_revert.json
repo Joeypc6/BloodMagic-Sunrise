@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "s",
+    "s"
+  ],
+  "key": {
+    "s": "bloodmagic:dungeon_stone_slab_vengeful"
+  },
+  "result": {
+    "id": "bloodmagic:dungeon_stone_vengeful"
+  }
+}

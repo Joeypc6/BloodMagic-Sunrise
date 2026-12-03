@@ -1,0 +1,12 @@
+{
+  "type": "bloodmagic:arc",
+  "input": "#c:ores/netherite_scrap",
+  "inputsize": 1,
+  "tool": "#bloodmagic:arc/explosive",
+  "output": {
+    "id": "bloodmagic:fragment_netherite_scrap",
+    "count": 3
+  },
+  "consumeingredient": false,
+  "addedoutput": []
+}

@@ -1,0 +1,12 @@
+{
+  "category": "harmful",
+  "color": 12223835,
+  "attribute_modifiers": [
+    {
+      "attribute": "minecraft:jump_strength",
+      "id": "bloodmagic:effect/grounded",
+      "amount": -1.0,
+      "operation": "add_multiplied_total"
+    }
+  ]
+}

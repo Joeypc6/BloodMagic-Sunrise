@@ -1,0 +1,14 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "#c:gunpowders",
+    "#c:gunpowders",
+    "#c:dusts/coal"
+  ],
+  "output": {
+    "id": "bloodmagic:explosivepowder"
+  },
+  "syphon": 500,
+  "ticks": 200,
+  "upgradeLevel": 1
+}

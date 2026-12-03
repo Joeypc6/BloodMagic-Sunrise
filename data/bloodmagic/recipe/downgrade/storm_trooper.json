@@ -1,0 +1,5 @@
+{
+  "type": "bloodmagic:livingdowngrade",
+  "input": "minecraft:arrow",
+  "resource": "bloodmagic:storm_trooper"
+}

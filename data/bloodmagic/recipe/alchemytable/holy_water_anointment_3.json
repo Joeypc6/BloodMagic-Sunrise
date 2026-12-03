@@ -1,0 +1,16 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "bloodmagic:holy_water_anointment",
+    "bloodmagic:strong_tau",
+    "bloodmagic:sand_hellforged",
+    "minecraft:glow_berries",
+    "minecraft:glistering_melon_slice"
+  ],
+  "output": {
+    "id": "bloodmagic:holy_water_anointment_3"
+  },
+  "syphon": 2000,
+  "ticks": 100,
+  "upgradeLevel": 4
+}

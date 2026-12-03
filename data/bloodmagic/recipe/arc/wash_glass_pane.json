@@ -1,0 +1,15 @@
+{
+  "type": "bloodmagic:arc",
+  "input": "#c:glass_panes",
+  "inputsize": 1,
+  "tool": "#bloodmagic:arc/hydrate",
+  "output": {
+    "id": "minecraft:glass_pane"
+  },
+  "consumeingredient": false,
+  "addedoutput": [],
+  "inputFluid": {
+    "fluid": "minecraft:water",
+    "amount": 333
+  }
+}

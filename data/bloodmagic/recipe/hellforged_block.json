@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "sss",
+    "sss",
+    "sss"
+  ],
+  "key": {
+    "s": "#c:ingots/hellforged"
+  },
+  "result": {
+    "id": "bloodmagic:dungeon_metal"
+  }
+}

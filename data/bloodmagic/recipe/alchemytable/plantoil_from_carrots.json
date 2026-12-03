@@ -1,0 +1,15 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "#c:crops/carrot",
+    "#c:crops/carrot",
+    "#c:crops/carrot",
+    "minecraft:bone_meal"
+  ],
+  "output": {
+    "id": "bloodmagic:plantoil"
+  },
+  "syphon": 100,
+  "ticks": 100,
+  "upgradeLevel": 1
+}

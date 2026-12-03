@@ -1,0 +1,16 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "bloodmagic:simplecatalyst",
+    "minecraft:brown_mushroom",
+    "minecraft:red_mushroom",
+    "minecraft:slime_ball",
+    "#c:dusts/coal"
+  ],
+  "output": {
+    "id": "bloodmagic:combinationalcatalyst"
+  },
+  "syphon": 2000,
+  "ticks": 100,
+  "upgradeLevel": 4
+}

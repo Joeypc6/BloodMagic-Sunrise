@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "sps",
+    "drd",
+    "sos"
+  ],
+  "key": {
+    "d": "bloodmagic:largebloodstonebrick",
+    "o": "bloodmagic:etherealslate",
+    "p": "bloodmagic:hellforgedparts",
+    "r": "bloodmagic:altarcapacityrune",
+    "s": "minecraft:netherite_scrap"
+  },
+  "result": {
+    "id": "bloodmagic:altarcapacityrune2"
+  }
+}

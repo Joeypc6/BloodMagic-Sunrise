@@ -1,0 +1,19 @@
+{
+  "type": "bloodmagic:arc",
+  "input": "#bloodmagic:fragments/copper",
+  "inputsize": 1,
+  "tool": "#bloodmagic:arc/resonator",
+  "output": {
+    "id": "bloodmagic:coppergravel"
+  },
+  "consumeingredient": false,
+  "addedoutput": [
+    {
+      "output": {
+        "id": "bloodmagic:corrupted_tinydust"
+      },
+      "chance": 0.25,
+      "mainchance": 0.0
+    }
+  ]
+}

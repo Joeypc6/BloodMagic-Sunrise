@@ -1,0 +1,15 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "minecraft:bucket",
+    "#c:strings",
+    "#c:strings",
+    "#c:gunpowders"
+  ],
+  "output": {
+    "id": "bloodmagic:reagentvoid"
+  },
+  "syphon": 1000,
+  "ticks": 200,
+  "upgradeLevel": 2
+}

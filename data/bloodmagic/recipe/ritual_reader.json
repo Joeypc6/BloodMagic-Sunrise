@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "gog",
+    "isi",
+    " s "
+  ],
+  "key": {
+    "g": "#c:glass_blocks",
+    "i": "#c:ingots/gold",
+    "o": {
+      "neoforge:ingredient_type": "bloodmagic:bloodorb",
+      "orb_tier": 4
+    },
+    "s": "bloodmagic:demonslate"
+  },
+  "result": {
+    "id": "bloodmagic:ritualtinkerer"
+  }
+}

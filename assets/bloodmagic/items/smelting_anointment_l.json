@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "bloodmagic:item/smelting_anointment_l",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -3268567
+      }
+    ]
+  }
+}

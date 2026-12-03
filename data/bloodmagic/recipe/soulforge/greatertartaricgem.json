@@ -1,0 +1,12 @@
+{
+  "type": "bloodmagic:soulforge",
+  "input0": "bloodmagic:soulgemcommon",
+  "input1": "bloodmagic:demonslate",
+  "input2": "bloodmagic:weakbloodshard",
+  "input3": "#bloodmagic:crystals/demon",
+  "output": {
+    "id": "bloodmagic:soulgemgreater"
+  },
+  "minimumDrain": 1000.0,
+  "drain": 100.0
+}

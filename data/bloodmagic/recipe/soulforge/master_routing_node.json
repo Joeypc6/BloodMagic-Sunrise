@@ -1,0 +1,11 @@
+{
+  "type": "bloodmagic:soulforge",
+  "input0": "#c:storage_blocks/iron",
+  "input1": "#c:gems/diamond",
+  "input2": "bloodmagic:infusedslate",
+  "output": {
+    "id": "bloodmagic:masterroutingnode"
+  },
+  "minimumDrain": 400.0,
+  "drain": 200.0
+}

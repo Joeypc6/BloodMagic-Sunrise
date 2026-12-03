@@ -1,0 +1,11 @@
+{
+  "type": "bloodmagic:arc",
+  "input": "bloodmagic:masterbloodorb",
+  "inputsize": 1,
+  "tool": "#bloodmagic:arc/reverter",
+  "output": {
+    "id": "bloodmagic:weakbloodshard"
+  },
+  "consumeingredient": true,
+  "addedoutput": []
+}

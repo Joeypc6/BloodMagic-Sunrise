@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": "bloodmagic:dungeon_tile"
+  },
+  "result": {
+    "id": "bloodmagic:dungeon_tile_slab",
+    "count": 6
+  }
+}

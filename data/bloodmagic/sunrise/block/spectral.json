@@ -1,0 +1,30 @@
+{
+  "template": "minecraft:stone",
+  "item": false,
+  "properties": {
+    "hardness": 100.0,
+    "explosion_resistance": 100.0,
+    "sounds": "minecraft:iron_block",
+    "requires_tool": false,
+    "occludes": false,
+    "replaceable": true
+  },
+  "state_properties": {
+    "spectral": {
+      "type": "enum",
+      "values": [
+        "solid",
+        "leaking"
+      ]
+    }
+  },
+  "default_state": {
+    "spectral": "solid"
+  },
+  "shapes": {
+    "default": []
+  },
+  "collision_shapes": {
+    "default": []
+  }
+}

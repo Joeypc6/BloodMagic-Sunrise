@@ -1,0 +1,11 @@
+{
+  "type": "bloodmagic:altar",
+  "input": "#c:storage_blocks/redstone",
+  "output": {
+    "id": "bloodmagic:apprenticebloodorb"
+  },
+  "upgradeLevel": 1,
+  "altarSyphon": 5000,
+  "consumptionRate": 5,
+  "drainRate": 5
+}

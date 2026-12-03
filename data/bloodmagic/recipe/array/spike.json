@@ -1,0 +1,9 @@
+{
+  "type": "bloodmagic:array",
+  "texture": "bloodmagic:textures/models/alchemyarrays/spikearray.png",
+  "baseinput": "minecraft:cobblestone",
+  "addedinput": "#c:ingots/iron",
+  "output": {
+    "id": "minecraft:bedrock"
+  }
+}

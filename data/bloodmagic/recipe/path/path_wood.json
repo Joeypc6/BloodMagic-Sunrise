@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#minecraft:planks",
+    "#minecraft:planks",
+    "#minecraft:planks",
+    "#minecraft:planks",
+    {
+      "neoforge:ingredient_type": "bloodmagic:bloodorb",
+      "orb_tier": 2
+    }
+  ],
+  "result": {
+    "id": "bloodmagic:woodbrickpath",
+    "count": 4
+  }
+}

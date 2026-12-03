@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "bcb",
+    "aba"
+  ],
+  "key": {
+    "a": "#c:obsidians",
+    "b": "bloodmagic:ritualstone",
+    "c": {
+      "neoforge:ingredient_type": "bloodmagic:bloodorb",
+      "orb_tier": 3
+    }
+  },
+  "result": {
+    "id": "bloodmagic:masterritualstone"
+  }
+}

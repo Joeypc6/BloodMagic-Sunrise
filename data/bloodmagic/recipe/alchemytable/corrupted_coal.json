@@ -1,0 +1,14 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "#c:dusts/coal",
+    "bloodmagic:corrupted_dust"
+  ],
+  "output": {
+    "id": "bloodmagic:coalsand",
+    "count": 3
+  },
+  "syphon": 50,
+  "ticks": 50,
+  "upgradeLevel": 3
+}

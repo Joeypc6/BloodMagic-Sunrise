@@ -1,0 +1,15 @@
+{
+  "type": "bloodmagic:arc",
+  "input": "minecraft:copper_block",
+  "inputsize": 1,
+  "tool": "#bloodmagic:arc/hydrate",
+  "output": {
+    "id": "minecraft:exposed_copper"
+  },
+  "consumeingredient": false,
+  "addedoutput": [],
+  "inputFluid": {
+    "fluid": "minecraft:water",
+    "amount": 200
+  }
+}

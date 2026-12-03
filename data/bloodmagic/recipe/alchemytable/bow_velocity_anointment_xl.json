@@ -1,0 +1,16 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "bloodmagic:bow_velocity_anointment",
+    "bloodmagic:tauoil",
+    "#c:nuggets/gold",
+    "bloodmagic:sand_hellforged",
+    "minecraft:amethyst_shard"
+  ],
+  "output": {
+    "id": "bloodmagic:bow_velocity_anointment_xl"
+  },
+  "syphon": 2000,
+  "ticks": 100,
+  "upgradeLevel": 4
+}

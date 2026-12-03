@@ -1,0 +1,9 @@
+{
+  "type": "bloodmagic:array",
+  "texture": "bloodmagic:textures/models/alchemyarrays/divinationsigil.png",
+  "baseinput": "minecraft:redstone",
+  "addedinput": "bloodmagic:blankslate",
+  "output": {
+    "id": "bloodmagic:divinationsigil"
+  }
+}

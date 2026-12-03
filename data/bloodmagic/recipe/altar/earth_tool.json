@@ -1,0 +1,11 @@
+{
+  "type": "bloodmagic:altar",
+  "input": "#c:obsidians",
+  "output": {
+    "id": "bloodmagic:earthscribetool"
+  },
+  "upgradeLevel": 2,
+  "altarSyphon": 1000,
+  "consumptionRate": 5,
+  "drainRate": 5
+}

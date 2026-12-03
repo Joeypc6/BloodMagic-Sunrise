@@ -1,0 +1,9 @@
+{
+  "type": "bloodmagic:array",
+  "texture": "bloodmagic:textures/models/alchemyarrays/watersigil.png",
+  "baseinput": "bloodmagic:reagentwater",
+  "addedinput": "bloodmagic:blankslate",
+  "output": {
+    "id": "bloodmagic:watersigil"
+  }
+}

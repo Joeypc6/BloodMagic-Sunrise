@@ -1,0 +1,12 @@
+{
+  "type": "bloodmagic:arc",
+  "input": "#c:ores/gold",
+  "inputsize": 1,
+  "tool": "#bloodmagic:arc/cuttingfluid",
+  "output": {
+    "id": "bloodmagic:goldsand",
+    "count": 3
+  },
+  "consumeingredient": false,
+  "addedoutput": []
+}

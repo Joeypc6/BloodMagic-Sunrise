@@ -1,0 +1,19 @@
+{
+  "type": "bloodmagic:arc",
+  "input": "#c:raw_materials/hellforged",
+  "inputsize": 1,
+  "tool": "#bloodmagic:arc/cuttingfluid",
+  "output": {
+    "id": "bloodmagic:sand_hellforged"
+  },
+  "consumeingredient": false,
+  "addedoutput": [
+    {
+      "output": {
+        "id": "bloodmagic:sand_hellforged"
+      },
+      "chance": 0.17,
+      "mainchance": 0.33
+    }
+  ]
+}

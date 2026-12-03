@@ -1,0 +1,11 @@
+{
+  "type": "bloodmagic:soulforge",
+  "input0": "#c:stones",
+  "input1": "#c:ingots/copper",
+  "input2": "bloodmagic:defaultcrystal",
+  "output": {
+    "id": "bloodmagic:resonator"
+  },
+  "minimumDrain": 1200.0,
+  "drain": 100.0
+}

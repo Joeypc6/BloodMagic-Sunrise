@@ -1,0 +1,11 @@
+{
+  "type": "bloodmagic:altar",
+  "input": "#c:strings",
+  "output": {
+    "id": "bloodmagic:soulsnare"
+  },
+  "upgradeLevel": 0,
+  "altarSyphon": 500,
+  "consumptionRate": 5,
+  "drainRate": 1
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": "#c:dusts/netherite_scrap",
+  "result": {
+    "id": "minecraft:netherite_scrap"
+  },
+  "experience": 0.0,
+  "cookingtime": 200
+}

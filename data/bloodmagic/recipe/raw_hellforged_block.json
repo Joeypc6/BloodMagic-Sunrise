@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "sss",
+    "sss",
+    "sss"
+  ],
+  "key": {
+    "s": "bloodmagic:rawdemonite"
+  },
+  "result": {
+    "id": "bloodmagic:rawdemoniteblock"
+  }
+}

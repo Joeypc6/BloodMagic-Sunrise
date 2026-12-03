@@ -1,0 +1,12 @@
+{
+  "type": "bloodmagic:soulforge",
+  "input0": "#c:gems/amethyst",
+  "input1": "#c:ingots",
+  "input2": "bloodmagic:defaultcrystal",
+  "input3": "bloodmagic:tauoil",
+  "output": {
+    "id": "bloodmagic:primitive_crystalline_resonator"
+  },
+  "minimumDrain": 1200.0,
+  "drain": 200.0
+}

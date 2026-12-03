@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "sss",
+    "scs",
+    "sss"
+  ],
+  "key": {
+    "c": "bloodmagic:corrosivecrystal",
+    "s": "minecraft:stone"
+  },
+  "result": {
+    "id": "bloodmagic:dungeon_stone_corrosive",
+    "count": 64
+  }
+}

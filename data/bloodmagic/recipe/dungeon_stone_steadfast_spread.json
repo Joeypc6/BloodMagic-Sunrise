@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "hs",
+    "ss"
+  ],
+  "key": {
+    "h": "bloodmagic:dungeon_stone_steadfast",
+    "s": "minecraft:stone"
+  },
+  "result": {
+    "id": "bloodmagic:dungeon_stone_steadfast",
+    "count": 4
+  }
+}

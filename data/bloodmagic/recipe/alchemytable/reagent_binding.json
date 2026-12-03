@@ -1,0 +1,15 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "#c:dusts/glowstone",
+    "#c:dusts/redstone",
+    "#c:gunpowders",
+    "#c:nuggets/gold"
+  ],
+  "output": {
+    "id": "bloodmagic:reagentbinding"
+  },
+  "syphon": 1000,
+  "ticks": 200,
+  "upgradeLevel": 3
+}

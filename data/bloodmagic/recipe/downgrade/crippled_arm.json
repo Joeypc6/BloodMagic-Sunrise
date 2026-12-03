@@ -1,0 +1,5 @@
+{
+  "type": "bloodmagic:livingdowngrade",
+  "input": "minecraft:shield",
+  "resource": "bloodmagic:crippled_arm"
+}

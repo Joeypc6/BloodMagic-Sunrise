@@ -1,0 +1,11 @@
+{
+  "type": "bloodmagic:altar",
+  "input": "minecraft:bucket",
+  "output": {
+    "id": "bloodmagic:life_essence_fluid_bucket"
+  },
+  "upgradeLevel": 0,
+  "altarSyphon": 1000,
+  "consumptionRate": 5,
+  "drainRate": 0
+}

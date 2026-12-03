@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#c:stones",
+    "#c:stones",
+    "#c:stones",
+    "#c:stones",
+    {
+      "neoforge:ingredient_type": "bloodmagic:bloodorb",
+      "orb_tier": 3
+    }
+  ],
+  "result": {
+    "id": "bloodmagic:stonebrickpath",
+    "count": 4
+  }
+}

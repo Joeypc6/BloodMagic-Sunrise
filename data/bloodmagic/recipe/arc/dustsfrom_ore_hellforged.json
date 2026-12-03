@@ -1,0 +1,12 @@
+{
+  "type": "bloodmagic:arc",
+  "input": "#c:ores/hellforged",
+  "inputsize": 1,
+  "tool": "#bloodmagic:arc/cuttingfluid",
+  "output": {
+    "id": "bloodmagic:sand_hellforged",
+    "count": 3
+  },
+  "consumeingredient": false,
+  "addedoutput": []
+}

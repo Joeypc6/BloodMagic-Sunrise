@@ -1,0 +1,15 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "#c:glass_blocks",
+    "#c:stones",
+    "bloodmagic:blankslate"
+  ],
+  "output": {
+    "id": "bloodmagic:componentframeparts",
+    "count": 2
+  },
+  "syphon": 1000,
+  "ticks": 100,
+  "upgradeLevel": 3
+}

@@ -1,0 +1,12 @@
+{
+  "category": "beneficial",
+  "color": 3938957,
+  "attribute_modifiers": [
+    {
+      "attribute": "minecraft:armor_toughness",
+      "id": "bloodmagic:effect/hard_cloak",
+      "amount": 3.0,
+      "operation": "add_value"
+    }
+  ]
+}

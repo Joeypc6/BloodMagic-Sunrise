@@ -1,0 +1,12 @@
+{
+  "type": "bloodmagic:soulforge",
+  "input0": "#c:dusts/redstone",
+  "input1": "#c:ingots/gold",
+  "input2": "#c:glass_blocks",
+  "input3": "#c:gems/lapis",
+  "output": {
+    "id": "bloodmagic:soulgempetty"
+  },
+  "minimumDrain": 1.0,
+  "drain": 1.0
+}

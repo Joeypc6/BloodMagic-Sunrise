@@ -1,0 +1,11 @@
+{
+  "type": "bloodmagic:arc",
+  "input": "bloodmagic:apprenticebloodorb",
+  "inputsize": 1,
+  "tool": "#bloodmagic:arc/reverter",
+  "output": {
+    "id": "minecraft:redstone_block"
+  },
+  "consumeingredient": true,
+  "addedoutput": []
+}

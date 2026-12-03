@@ -1,0 +1,12 @@
+{
+  "type": "bloodmagic:soulforge",
+  "input0": "bloodmagic:steadfastcrystal",
+  "input1": "bloodmagic:steadfastcrystal",
+  "input2": "bloodmagic:steadfastcrystal",
+  "input3": "bloodmagic:steadfastcrystal",
+  "output": {
+    "id": "bloodmagic:steadfastdemoncrystal"
+  },
+  "minimumDrain": 1200.0,
+  "drain": 100.0
+}

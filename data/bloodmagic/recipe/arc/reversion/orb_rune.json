@@ -1,0 +1,27 @@
+{
+  "type": "bloodmagic:arc",
+  "input": "bloodmagic:orbcapacityrune2",
+  "inputsize": 1,
+  "tool": "#bloodmagic:arc/reverter",
+  "output": {
+    "id": "bloodmagic:orbcapacityrune"
+  },
+  "consumeingredient": false,
+  "addedoutput": [
+    {
+      "output": {
+        "id": "bloodmagic:hellforgedparts"
+      },
+      "chance": 0.0,
+      "mainchance": 1.0
+    },
+    {
+      "output": {
+        "id": "minecraft:netherite_scrap",
+        "count": 4
+      },
+      "chance": 0.0,
+      "mainchance": 1.0
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "template": "minecraft:stone",
+  "properties": {
+    "hardness": 2.0,
+    "explosion_resistance": 5.0,
+    "sounds": "minecraft:stone",
+    "requires_tool": true,
+    "occludes": false
+  },
+  "state_properties": {
+    "down": {
+      "type": "enum",
+      "values": [
+        "false",
+        "true"
+      ]
+    },
+    "up": {
+      "type": "enum",
+      "values": [
+        "false",
+        "true"
+      ]
+    },
+    "north": {
+      "type": "enum",
+      "values": [
+        "false",
+        "true"
+      ]
+    },
+    "south": {
+      "type": "enum",
+      "values": [
+        "false",
+        "true"
+      ]
+    },
+    "west": {
+      "type": "enum",
+      "values": [
+        "false",
+        "true"
+      ]
+    },
+    "east": {
+      "type": "enum",
+      "values": [
+        "false",
+        "true"
+      ]
+    }
+  },
+  "default_state": {
+    "down": "false",
+    "up": "false",
+    "north": "false",
+    "south": "false",
+    "west": "false",
+    "east": "false"
+  },
+  "shapes": {
+    "default": [
+      [
+        0.375,
+        0.375,
+        0.375,
+        0.625,
+        0.625,
+        0.625
+      ]
+    ]
+  }
+}

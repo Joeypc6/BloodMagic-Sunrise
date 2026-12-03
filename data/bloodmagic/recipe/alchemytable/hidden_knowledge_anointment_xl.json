@@ -1,0 +1,16 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "bloodmagic:hidden_knowledge_anointment",
+    "bloodmagic:tauoil",
+    "minecraft:enchanted_book",
+    "bloodmagic:sand_hellforged",
+    "minecraft:amethyst_shard"
+  ],
+  "output": {
+    "id": "bloodmagic:hidden_knowledge_anointment_xl"
+  },
+  "syphon": 2000,
+  "ticks": 100,
+  "upgradeLevel": 4
+}

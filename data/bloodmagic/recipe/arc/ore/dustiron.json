@@ -1,0 +1,12 @@
+{
+  "type": "bloodmagic:arc",
+  "input": "minecraft:iron_ore",
+  "inputsize": 1,
+  "tool": "#bloodmagic:arc/cuttingfluid",
+  "output": {
+    "id": "bloodmagic:ironsand",
+    "count": 3
+  },
+  "consumeingredient": false,
+  "addedoutput": []
+}

@@ -1,0 +1,5 @@
+{
+  "type": "bloodmagic:livingdowngrade",
+  "input": "minecraft:stone_sword",
+  "resource": "bloodmagic:melee_decrease"
+}

@@ -1,0 +1,12 @@
+{
+  "type": "bloodmagic:soulforge",
+  "input0": "#c:stones",
+  "input1": "#c:glass_blocks",
+  "input2": "#c:dusts/redstone",
+  "input3": "#c:dusts/glowstone",
+  "output": {
+    "id": "bloodmagic:itemroutingnode"
+  },
+  "minimumDrain": 400.0,
+  "drain": 5.0
+}

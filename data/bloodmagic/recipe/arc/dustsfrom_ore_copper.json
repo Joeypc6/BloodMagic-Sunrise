@@ -1,0 +1,12 @@
+{
+  "type": "bloodmagic:arc",
+  "input": "#c:ores/copper",
+  "inputsize": 1,
+  "tool": "#bloodmagic:arc/cuttingfluid",
+  "output": {
+    "id": "bloodmagic:coppersand",
+    "count": 3
+  },
+  "consumeingredient": false,
+  "addedoutput": []
+}

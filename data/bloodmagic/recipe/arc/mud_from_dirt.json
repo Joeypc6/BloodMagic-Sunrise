@@ -1,0 +1,15 @@
+{
+  "type": "bloodmagic:arc",
+  "input": "minecraft:dirt",
+  "inputsize": 1,
+  "tool": "#bloodmagic:arc/hydrate",
+  "output": {
+    "id": "minecraft:mud"
+  },
+  "consumeingredient": false,
+  "addedoutput": [],
+  "inputFluid": {
+    "fluid": "minecraft:water",
+    "amount": 200
+  }
+}

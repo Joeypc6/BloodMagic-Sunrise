@@ -1,0 +1,15 @@
+{
+  "type": "bloodmagic:arc",
+  "input": "minecraft:cyan_concrete_powder",
+  "inputsize": 1,
+  "tool": "#bloodmagic:arc/hydrate",
+  "output": {
+    "id": "minecraft:cyan_concrete"
+  },
+  "consumeingredient": false,
+  "addedoutput": [],
+  "inputFluid": {
+    "fluid": "minecraft:water",
+    "amount": 200
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cdc",
+    "aba"
+  ],
+  "key": {
+    "a": "#c:stones",
+    "b": "bloodmagic:blankslate",
+    "c": "minecraft:sugar",
+    "d": "bloodmagic:blankrune"
+  },
+  "result": {
+    "id": "bloodmagic:speedrune"
+  }
+}

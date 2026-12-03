@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "csc",
+    "cfc",
+    "coc"
+  ],
+  "key": {
+    "c": "#c:cobblestones",
+    "f": "#c:storage_blocks/coal",
+    "o": {
+      "neoforge:ingredient_type": "bloodmagic:bloodorb",
+      "orb_tier": 3
+    },
+    "s": "bloodmagic:blankslate"
+  },
+  "result": {
+    "id": "bloodmagic:furnacecell_primitive"
+  }
+}

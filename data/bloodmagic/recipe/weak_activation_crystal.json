@@ -1,0 +1,11 @@
+{
+  "type": "bloodmagic:altar",
+  "input": "bloodmagic:lavacrystal",
+  "output": {
+    "id": "bloodmagic:activationcrystalweak"
+  },
+  "upgradeLevel": 2,
+  "altarSyphon": 10000,
+  "consumptionRate": 20,
+  "drainRate": 10
+}

@@ -1,0 +1,80 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "bloodmagic:type",
+    "entries": [
+      {
+        "threshold": 1.0,
+        "model": {
+          "type": "minecraft:condition",
+          "property": "bloodmagic:active",
+          "on_true": {
+            "type": "minecraft:model",
+            "model": "bloodmagic:item/variants/soulsword_corrosive_activated"
+          },
+          "on_false": {
+            "type": "minecraft:model",
+            "model": "bloodmagic:item/variants/soulsword_corrosive_deactivated"
+          }
+        }
+      },
+      {
+        "threshold": 2.0,
+        "model": {
+          "type": "minecraft:condition",
+          "property": "bloodmagic:active",
+          "on_true": {
+            "type": "minecraft:model",
+            "model": "bloodmagic:item/variants/soulsword_destructive_activated"
+          },
+          "on_false": {
+            "type": "minecraft:model",
+            "model": "bloodmagic:item/variants/soulsword_destructive_deactivated"
+          }
+        }
+      },
+      {
+        "threshold": 3.0,
+        "model": {
+          "type": "minecraft:condition",
+          "property": "bloodmagic:active",
+          "on_true": {
+            "type": "minecraft:model",
+            "model": "bloodmagic:item/variants/soulsword_vengeful_activated"
+          },
+          "on_false": {
+            "type": "minecraft:model",
+            "model": "bloodmagic:item/variants/soulsword_vengeful_deactivated"
+          }
+        }
+      },
+      {
+        "threshold": 4.0,
+        "model": {
+          "type": "minecraft:condition",
+          "property": "bloodmagic:active",
+          "on_true": {
+            "type": "minecraft:model",
+            "model": "bloodmagic:item/variants/soulsword_steadfast_activated"
+          },
+          "on_false": {
+            "type": "minecraft:model",
+            "model": "bloodmagic:item/variants/soulsword_steadfast_deactivated"
+          }
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:condition",
+      "property": "bloodmagic:active",
+      "on_true": {
+        "type": "minecraft:model",
+        "model": "bloodmagic:item/variants/soulsword_activated"
+      },
+      "on_false": {
+        "type": "minecraft:model",
+        "model": "bloodmagic:item/variants/soulsword_deactivated"
+      }
+    }
+  }
+}

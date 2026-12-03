@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "sss",
+    "wbw",
+    "gog"
+  ],
+  "key": {
+    "b": "#c:ingots/iron",
+    "g": "#c:ingots/gold",
+    "o": "bloodmagic:blankslate",
+    "s": "#c:stones",
+    "w": "#minecraft:planks"
+  },
+  "result": {
+    "id": "bloodmagic:alchemytable"
+  }
+}

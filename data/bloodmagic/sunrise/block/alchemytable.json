@@ -1,0 +1,40 @@
+{
+  "template": "minecraft:stone",
+  "state_properties": {
+    "direction": {
+      "type": "enum",
+      "values": [
+        "north",
+        "south",
+        "west",
+        "east"
+      ]
+    },
+    "invisible": {
+      "type": "enum",
+      "values": [
+        "false",
+        "true"
+      ]
+    }
+  },
+  "properties": {
+    "hardness": 2.0,
+    "explosion_resistance": 5.0,
+    "sounds": "minecraft:stone",
+    "requires_tool": true,
+    "occludes": false
+  },
+  "shapes": {
+    "default": [
+      [
+        0.0625,
+        0,
+        0.0625,
+        0.9375,
+        0.9375,
+        0.9375
+      ]
+    ]
+  }
+}

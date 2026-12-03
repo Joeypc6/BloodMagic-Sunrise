@@ -1,0 +1,13 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "minecraft:gilded_blackstone"
+  ],
+  "output": {
+    "id": "minecraft:gold_nugget",
+    "count": 9
+  },
+  "syphon": 200,
+  "ticks": 100,
+  "upgradeLevel": 2
+}

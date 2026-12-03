@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": "bloodmagic:dungeon_tile_corrosive"
+  },
+  "result": {
+    "id": "bloodmagic:dungeon_tile_slab_corrosive",
+    "count": 6
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "bloodmagic:soulforge",
+  "input0": "bloodmagic:soulgempetty",
+  "input1": "minecraft:iron_shovel",
+  "output": {
+    "id": "bloodmagic:soulshovel"
+  },
+  "minimumDrain": 0.0,
+  "drain": 0.0
+}

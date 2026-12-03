@@ -1,0 +1,19 @@
+{
+  "type": "bloodmagic:arc",
+  "input": "#c:raw_materials/gold",
+  "inputsize": 1,
+  "tool": "#bloodmagic:arc/cuttingfluid",
+  "output": {
+    "id": "bloodmagic:goldsand"
+  },
+  "consumeingredient": false,
+  "addedoutput": [
+    {
+      "output": {
+        "id": "bloodmagic:goldsand"
+      },
+      "chance": 0.17,
+      "mainchance": 0.33
+    }
+  ]
+}

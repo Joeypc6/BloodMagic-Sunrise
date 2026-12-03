@@ -1,0 +1,9 @@
+{
+  "type": "bloodmagic:array",
+  "texture": "bloodmagic:textures/models/alchemyarrays/voidsigil.png",
+  "baseinput": "bloodmagic:reagentvoid",
+  "addedinput": "bloodmagic:reinforcedslate",
+  "output": {
+    "id": "bloodmagic:voidsigil"
+  }
+}

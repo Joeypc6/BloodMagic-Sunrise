@@ -1,0 +1,9 @@
+{
+  "type": "bloodmagic:array",
+  "texture": "bloodmagic:textures/models/alchemyarrays/lavasigil.png",
+  "baseinput": "bloodmagic:reagentlava",
+  "addedinput": "bloodmagic:blankslate",
+  "output": {
+    "id": "bloodmagic:lavasigil"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "bloodmagic:tauoil",
+    "#c:dusts/glowstone",
+    "#c:gunpowders",
+    "minecraft:sugar",
+    "#c:dusts/sulfur",
+    "bloodmagic:watersigil"
+  ],
+  "output": {
+    "id": "bloodmagic:intermediatecuttingfluid"
+  },
+  "syphon": 2100,
+  "ticks": 200,
+  "upgradeLevel": 3
+}

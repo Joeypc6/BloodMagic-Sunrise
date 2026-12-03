@@ -1,0 +1,15 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "bloodmagic:componentframeparts",
+    "#c:leather",
+    "#c:dusts/redstone",
+    "#c:dyes/red"
+  ],
+  "output": {
+    "id": "bloodmagic:itemrouterfilterexact"
+  },
+  "syphon": 500,
+  "ticks": 100,
+  "upgradeLevel": 3
+}

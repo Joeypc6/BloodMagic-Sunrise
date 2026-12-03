@@ -1,0 +1,9 @@
+{
+  "type": "bloodmagic:array",
+  "texture": "bloodmagic:textures/models/alchemyarrays/fastminersigil.png",
+  "baseinput": "bloodmagic:reagentfastminer",
+  "addedinput": "bloodmagic:reinforcedslate",
+  "output": {
+    "id": "bloodmagic:miningsigil"
+  }
+}

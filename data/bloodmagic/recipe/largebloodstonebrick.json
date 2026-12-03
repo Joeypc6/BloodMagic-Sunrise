@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#c:stones",
+    "bloodmagic:weakbloodshard"
+  ],
+  "result": {
+    "id": "bloodmagic:largebloodstonebrick",
+    "count": 8
+  }
+}

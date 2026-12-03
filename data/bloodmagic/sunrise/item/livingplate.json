@@ -1,0 +1,15 @@
+{
+  "template": "minecraft:iron_chestplate",
+  "max_stack_size": 1,
+  "components": {
+    "minecraft:max_damage": 528,
+    "minecraft:repairable": {
+      "items": "bloodmagic:reagentbinding"
+    },
+    "minecraft:equippable": {
+      "slot": "chest",
+      "asset_id": "bloodmagic:living",
+      "equip_sound": "minecraft:item.armor.equip_iron"
+    }
+  }
+}

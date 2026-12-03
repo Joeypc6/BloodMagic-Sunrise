@@ -1,0 +1,11 @@
+{
+  "type": "bloodmagic:altar",
+  "input": "#c:gems/diamond",
+  "output": {
+    "id": "bloodmagic:weakbloodorb"
+  },
+  "upgradeLevel": 0,
+  "altarSyphon": 2000,
+  "consumptionRate": 5,
+  "drainRate": 1
+}

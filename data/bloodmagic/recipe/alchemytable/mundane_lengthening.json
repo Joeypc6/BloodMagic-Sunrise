@@ -1,0 +1,15 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "bloodmagic:weak_tau",
+    "bloodmagic:simplecatalyst",
+    "#c:dusts/redstone",
+    "#c:dusts/redstone"
+  ],
+  "output": {
+    "id": "bloodmagic:mundanelengtheningcatalyst"
+  },
+  "syphon": 1000,
+  "ticks": 100,
+  "upgradeLevel": 4
+}

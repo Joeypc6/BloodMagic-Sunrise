@@ -1,0 +1,15 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "bloodmagic:plantoil",
+    "bloodmagic:plantoil",
+    "#c:dusts/coal"
+  ],
+  "output": {
+    "id": "bloodmagic:saltpeter",
+    "count": 3
+  },
+  "syphon": 200,
+  "ticks": 200,
+  "upgradeLevel": 1
+}

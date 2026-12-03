@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bloodmagic:enhancedteleposerfocus",
+    "bloodmagic:weakbloodshard"
+  ],
+  "result": {
+    "id": "bloodmagic:reinforcedteleposerfocus"
+  }
+}

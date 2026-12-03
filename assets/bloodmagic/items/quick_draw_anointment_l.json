@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "bloodmagic:item/quick_draw_anointment_l",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -990928
+      }
+    ]
+  }
+}

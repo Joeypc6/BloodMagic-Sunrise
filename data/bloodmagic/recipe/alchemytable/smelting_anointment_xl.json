@@ -1,0 +1,19 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "bloodmagic:smelting_anointment",
+    "bloodmagic:tauoil",
+    [
+      "minecraft:charcoal",
+      "minecraft:coal"
+    ],
+    "bloodmagic:sand_hellforged",
+    "minecraft:amethyst_shard"
+  ],
+  "output": {
+    "id": "bloodmagic:smelting_anointment_xl"
+  },
+  "syphon": 2000,
+  "ticks": 100,
+  "upgradeLevel": 4
+}

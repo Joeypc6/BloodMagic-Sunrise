@@ -1,0 +1,12 @@
+{
+  "type": "bloodmagic:soulforge",
+  "input0": "#c:crops/nether_wart",
+  "input1": "bloodmagic:tauoil",
+  "input2": "#c:dusts/sulfur",
+  "input3": "minecraft:wheat_seeds",
+  "output": {
+    "id": "bloodmagic:corrosivecatalyst"
+  },
+  "minimumDrain": 400.0,
+  "drain": 20.0
+}

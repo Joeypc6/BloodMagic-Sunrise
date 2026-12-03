@@ -1,0 +1,12 @@
+{
+  "type": "bloodmagic:soulforge",
+  "input0": "bloodmagic:soulforge",
+  "input1": "#c:stones",
+  "input2": "#c:gems/lapis",
+  "input3": "#c:glass_blocks",
+  "output": {
+    "id": "bloodmagic:demoncrystallizer"
+  },
+  "minimumDrain": 500.0,
+  "drain": 100.0
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "bcb",
+    "aba"
+  ],
+  "key": {
+    "a": "#c:obsidians",
+    "b": "bloodmagic:reinforcedslate",
+    "c": {
+      "neoforge:ingredient_type": "bloodmagic:bloodorb",
+      "orb_tier": 2
+    }
+  },
+  "result": {
+    "id": "bloodmagic:ritualstone",
+    "count": 4
+  }
+}

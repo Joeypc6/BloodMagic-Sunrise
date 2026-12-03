@@ -1,0 +1,15 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "bloodmagic:weapon_repair_anointment",
+    "bloodmagic:tauoil",
+    "#c:ingots/copper",
+    "#c:dusts/gold"
+  ],
+  "output": {
+    "id": "bloodmagic:weapon_repair_anointment_l"
+  },
+  "syphon": 1000,
+  "ticks": 100,
+  "upgradeLevel": 3
+}

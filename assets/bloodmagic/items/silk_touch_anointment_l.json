@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "bloodmagic:item/silk_touch_anointment_l",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -16731905
+      }
+    ]
+  }
+}

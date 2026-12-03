@@ -1,0 +1,14 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "#c:ores/iron",
+    "#bloodmagic:arc/cuttingfluid"
+  ],
+  "output": {
+    "id": "bloodmagic:ironsand",
+    "count": 2
+  },
+  "syphon": 400,
+  "ticks": 200,
+  "upgradeLevel": 1
+}

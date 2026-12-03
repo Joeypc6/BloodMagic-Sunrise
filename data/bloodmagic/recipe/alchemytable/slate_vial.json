@@ -1,0 +1,18 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "bloodmagic:blankslate",
+    "#c:glass_blocks",
+    "#c:glass_blocks",
+    "#c:glass_blocks",
+    "#c:glass_blocks",
+    "#c:glass_blocks"
+  ],
+  "output": {
+    "id": "bloodmagic:slate_vial",
+    "count": 8
+  },
+  "syphon": 500,
+  "ticks": 200,
+  "upgradeLevel": 1
+}

@@ -1,0 +1,12 @@
+{
+  "type": "bloodmagic:soulforge",
+  "input0": "bloodmagic:vengefulcrystal",
+  "input1": "bloodmagic:vengefulcrystal",
+  "input2": "bloodmagic:vengefulcrystal",
+  "input3": "bloodmagic:vengefulcrystal",
+  "output": {
+    "id": "bloodmagic:vengefuldemoncrystal"
+  },
+  "minimumDrain": 1200.0,
+  "drain": 100.0
+}

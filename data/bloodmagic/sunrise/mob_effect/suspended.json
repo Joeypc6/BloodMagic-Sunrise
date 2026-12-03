@@ -1,0 +1,12 @@
+{
+  "category": "neutral",
+  "color": 2350561,
+  "attribute_modifiers": [
+    {
+      "attribute": "minecraft:gravity",
+      "id": "bloodmagic:effect/suspended",
+      "amount": -1.0,
+      "operation": "add_multiplied_total"
+    }
+  ]
+}

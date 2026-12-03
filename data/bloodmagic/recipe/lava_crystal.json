@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "bcb",
+    "ded"
+  ],
+  "key": {
+    "a": "#c:glass_blocks",
+    "b": "minecraft:lava_bucket",
+    "c": {
+      "neoforge:ingredient_type": "bloodmagic:bloodorb",
+      "orb_tier": 1
+    },
+    "d": "#c:obsidians",
+    "e": "#c:gems/diamond"
+  },
+  "result": {
+    "id": "bloodmagic:lavacrystal"
+  }
+}

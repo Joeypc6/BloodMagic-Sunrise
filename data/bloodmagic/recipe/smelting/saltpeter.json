@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": "bloodmagic:plantoil",
+  "result": {
+    "id": "bloodmagic:saltpeter"
+  },
+  "experience": 0.0,
+  "cookingtime": 200
+}

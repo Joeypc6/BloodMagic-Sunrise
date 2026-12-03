@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ggg",
+    "ete",
+    "ggg"
+  ],
+  "key": {
+    "e": "#c:ender_pearls",
+    "g": "#c:ingots/gold",
+    "t": "bloodmagic:teleposerfocus"
+  },
+  "result": {
+    "id": "bloodmagic:teleposer"
+  }
+}

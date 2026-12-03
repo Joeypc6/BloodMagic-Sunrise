@@ -1,0 +1,21 @@
+{
+  "type": "bloodmagic:arc",
+  "input": "minecraft:netherite_ingot",
+  "inputsize": 1,
+  "tool": "#bloodmagic:arc/reverter",
+  "output": {
+    "id": "minecraft:netherite_scrap",
+    "count": 4
+  },
+  "consumeingredient": false,
+  "addedoutput": [
+    {
+      "output": {
+        "id": "minecraft:gold_ingot",
+        "count": 4
+      },
+      "chance": 0.0,
+      "mainchance": 1.0
+    }
+  ]
+}

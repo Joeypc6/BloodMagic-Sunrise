@@ -1,0 +1,15 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "bloodmagic:slate_vial",
+    "#c:crops/nether_wart",
+    "minecraft:blaze_powder",
+    "#c:gems/quartz"
+  ],
+  "output": {
+    "id": "bloodmagic:melee_anointment"
+  },
+  "syphon": 500,
+  "ticks": 100,
+  "upgradeLevel": 1
+}

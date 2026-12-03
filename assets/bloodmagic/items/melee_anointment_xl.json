@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "bloodmagic:item/melee_anointment_xl",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -65536
+      }
+    ]
+  }
+}

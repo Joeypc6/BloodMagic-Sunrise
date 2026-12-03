@@ -1,0 +1,11 @@
+{
+  "type": "bloodmagic:arc",
+  "input": "minecraft:netherite_scrap",
+  "inputsize": 1,
+  "tool": "#bloodmagic:arc/explosive",
+  "output": {
+    "id": "bloodmagic:sand_netherite"
+  },
+  "consumeingredient": false,
+  "addedoutput": []
+}

@@ -1,0 +1,12 @@
+{
+  "type": "bloodmagic:soulforge",
+  "input0": "#c:gems/amethyst",
+  "input1": "#c:ingots/gold",
+  "input2": "bloodmagic:defaultcrystal",
+  "input3": "bloodmagic:ingot_hellforged",
+  "output": {
+    "id": "bloodmagic:hellforged_resonator"
+  },
+  "minimumDrain": 1200.0,
+  "drain": 400.0
+}

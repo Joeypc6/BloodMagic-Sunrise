@@ -1,0 +1,9 @@
+{
+  "type": "bloodmagic:array",
+  "texture": "bloodmagic:textures/models/alchemyarrays/updraftarray.png",
+  "baseinput": "minecraft:feather",
+  "addedinput": "#c:dusts/glowstone",
+  "output": {
+    "id": "minecraft:bedrock"
+  }
+}

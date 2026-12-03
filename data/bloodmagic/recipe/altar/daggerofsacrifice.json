@@ -1,0 +1,11 @@
+{
+  "type": "bloodmagic:altar",
+  "input": "minecraft:iron_sword",
+  "output": {
+    "id": "bloodmagic:daggerofsacrifice"
+  },
+  "upgradeLevel": 1,
+  "altarSyphon": 3000,
+  "consumptionRate": 5,
+  "drainRate": 5
+}

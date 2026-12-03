@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a a",
+    "aba",
+    "ccc"
+  ],
+  "key": {
+    "a": "#c:stones",
+    "b": "minecraft:furnace",
+    "c": "#c:ingots/gold"
+  },
+  "result": {
+    "id": "bloodmagic:altar"
+  }
+}

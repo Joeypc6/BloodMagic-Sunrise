@@ -1,0 +1,9 @@
+{
+  "type": "bloodmagic:array",
+  "texture": "bloodmagic:textures/models/alchemyarrays/lightsigil.png",
+  "baseinput": "bloodmagic:reagentbloodlight",
+  "addedinput": "bloodmagic:infusedslate",
+  "output": {
+    "id": "bloodmagic:bloodlightsigil"
+  }
+}

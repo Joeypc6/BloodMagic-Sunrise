@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "#c:storage_blocks/hellforged",
+  "result": {
+    "id": "bloodmagic:dungeon_metal"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "bloodmagic:altar",
+  "input": "bloodmagic:dungeon_metal",
+  "output": {
+    "id": "bloodmagic:archmagebloodorb"
+  },
+  "upgradeLevel": 4,
+  "altarSyphon": 80000,
+  "consumptionRate": 50,
+  "drainRate": 100
+}

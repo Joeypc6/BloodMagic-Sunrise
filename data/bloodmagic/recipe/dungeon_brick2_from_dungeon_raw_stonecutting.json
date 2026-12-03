@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "#bloodmagic:dungeon_raw",
+  "result": {
+    "id": "bloodmagic:dungeon_brick2"
+  }
+}

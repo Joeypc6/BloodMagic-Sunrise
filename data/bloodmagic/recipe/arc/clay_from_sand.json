@@ -1,0 +1,23 @@
+{
+  "type": "bloodmagic:arc",
+  "input": "#c:sands",
+  "inputsize": 1,
+  "tool": "#bloodmagic:arc/hydrate",
+  "output": {
+    "id": "minecraft:clay_ball"
+  },
+  "consumeingredient": false,
+  "addedoutput": [
+    {
+      "output": {
+        "id": "minecraft:clay_ball"
+      },
+      "chance": 0.5,
+      "mainchance": 0.0
+    }
+  ],
+  "inputFluid": {
+    "fluid": "minecraft:water",
+    "amount": 200
+  }
+}

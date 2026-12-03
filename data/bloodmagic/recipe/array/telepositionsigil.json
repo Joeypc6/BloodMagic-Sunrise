@@ -1,0 +1,9 @@
+{
+  "type": "bloodmagic:array",
+  "texture": "bloodmagic:textures/models/alchemyarrays/teleportation.png",
+  "baseinput": "bloodmagic:reagentteleposition",
+  "addedinput": "bloodmagic:demonslate",
+  "output": {
+    "id": "bloodmagic:telepositionsigil"
+  }
+}

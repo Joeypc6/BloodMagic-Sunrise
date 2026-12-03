@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "bloodmagic:living"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "bloodmagic:living"
+      }
+    ]
+  }
+}

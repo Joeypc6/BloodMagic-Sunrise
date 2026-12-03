@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "sss",
+    "SoS",
+    "IfI"
+  ],
+  "key": {
+    "I": "#c:storage_blocks/iron",
+    "S": "bloodmagic:infusedslate",
+    "f": "minecraft:furnace",
+    "o": {
+      "neoforge:ingredient_type": "bloodmagic:bloodorb",
+      "orb_tier": 3
+    },
+    "s": "#c:stones"
+  },
+  "result": {
+    "id": "bloodmagic:alchemicalreactionchamber"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "minecraft:packed_ice",
+    "minecraft:snow_block",
+    "minecraft:snowball",
+    "bloodmagic:watersigil"
+  ],
+  "output": {
+    "id": "bloodmagic:reagentfrost"
+  },
+  "syphon": 3000,
+  "ticks": 200,
+  "upgradeLevel": 3
+}

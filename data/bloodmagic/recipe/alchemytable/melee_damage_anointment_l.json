@@ -1,0 +1,15 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "bloodmagic:melee_anointment",
+    "bloodmagic:tauoil",
+    "minecraft:blaze_powder",
+    "#c:gems/quartz"
+  ],
+  "output": {
+    "id": "bloodmagic:melee_anointment_l"
+  },
+  "syphon": 1000,
+  "ticks": 100,
+  "upgradeLevel": 3
+}

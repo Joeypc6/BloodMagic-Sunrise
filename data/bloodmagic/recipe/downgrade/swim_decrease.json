@@ -1,0 +1,5 @@
+{
+  "type": "bloodmagic:livingdowngrade",
+  "input": "minecraft:water_bucket",
+  "resource": "bloodmagic:swim_decrease"
+}

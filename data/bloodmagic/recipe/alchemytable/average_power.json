@@ -1,0 +1,15 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "bloodmagic:strong_tau",
+    "bloodmagic:strengthenedcatalyst",
+    "#c:dusts/glowstone",
+    "#c:dusts/hellforged"
+  ],
+  "output": {
+    "id": "bloodmagic:averagepowercatalyst"
+  },
+  "syphon": 2000,
+  "ticks": 100,
+  "upgradeLevel": 4
+}

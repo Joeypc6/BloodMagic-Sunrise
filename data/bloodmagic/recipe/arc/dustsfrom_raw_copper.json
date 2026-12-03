@@ -1,0 +1,19 @@
+{
+  "type": "bloodmagic:arc",
+  "input": "#c:raw_materials/copper",
+  "inputsize": 1,
+  "tool": "#bloodmagic:arc/cuttingfluid",
+  "output": {
+    "id": "bloodmagic:coppersand"
+  },
+  "consumeingredient": false,
+  "addedoutput": [
+    {
+      "output": {
+        "id": "bloodmagic:coppersand"
+      },
+      "chance": 0.17,
+      "mainchance": 0.33
+    }
+  ]
+}

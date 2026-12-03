@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cdc",
+    "aea"
+  ],
+  "key": {
+    "a": "minecraft:bucket",
+    "b": "bloodmagic:demonslate",
+    "c": "#c:ingots/gold",
+    "d": "bloodmagic:speedrune",
+    "e": {
+      "neoforge:ingredient_type": "bloodmagic:bloodorb",
+      "orb_tier": 4
+    }
+  },
+  "result": {
+    "id": "bloodmagic:accelerationrune"
+  }
+}

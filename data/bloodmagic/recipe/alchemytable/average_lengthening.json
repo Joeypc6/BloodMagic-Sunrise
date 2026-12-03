@@ -1,0 +1,15 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "bloodmagic:weak_tau",
+    "bloodmagic:strengthenedcatalyst",
+    "#c:dusts/redstone",
+    "#c:dusts/hellforged"
+  ],
+  "output": {
+    "id": "bloodmagic:averagelengtheningcatalyst"
+  },
+  "syphon": 2000,
+  "ticks": 100,
+  "upgradeLevel": 4
+}

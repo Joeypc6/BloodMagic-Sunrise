@@ -1,0 +1,15 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "#minecraft:saplings",
+    "#minecraft:saplings",
+    "minecraft:sugar_cane",
+    "minecraft:sugar"
+  ],
+  "output": {
+    "id": "bloodmagic:reagentgrowth"
+  },
+  "syphon": 2000,
+  "ticks": 200,
+  "upgradeLevel": 2
+}

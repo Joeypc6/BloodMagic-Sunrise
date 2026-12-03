@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "bloodmagic:item/bow_velocity_anointment_3",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -16896
+      }
+    ]
+  }
+}

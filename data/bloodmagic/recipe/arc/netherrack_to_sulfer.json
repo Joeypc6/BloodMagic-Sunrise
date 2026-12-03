@@ -1,0 +1,15 @@
+{
+  "type": "bloodmagic:arc",
+  "input": "#c:netherracks",
+  "inputsize": 1,
+  "tool": "#bloodmagic:arc/explosive",
+  "output": {
+    "id": "bloodmagic:sulfur"
+  },
+  "consumeingredient": false,
+  "addedoutput": [],
+  "outputFluid": {
+    "fluid": "minecraft:lava",
+    "amount": 50
+  }
+}

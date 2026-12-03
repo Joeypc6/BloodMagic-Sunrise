@@ -1,0 +1,20 @@
+{
+  "type": "bloodmagic:arc",
+  "input": "#c:raw_materials/gold",
+  "inputsize": 1,
+  "tool": "#bloodmagic:arc/explosive",
+  "output": {
+    "id": "bloodmagic:goldfragment",
+    "count": 2
+  },
+  "consumeingredient": false,
+  "addedoutput": [
+    {
+      "output": {
+        "id": "bloodmagic:goldfragment"
+      },
+      "chance": 0.25,
+      "mainchance": 0.0
+    }
+  ]
+}

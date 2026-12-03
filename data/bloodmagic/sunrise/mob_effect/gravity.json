@@ -1,0 +1,12 @@
+{
+  "category": "harmful",
+  "color": 8388736,
+  "attribute_modifiers": [
+    {
+      "attribute": "minecraft:gravity",
+      "id": "bloodmagic:effect/gravity",
+      "amount": 0.5,
+      "operation": "add_multiplied_base"
+    }
+  ]
+}

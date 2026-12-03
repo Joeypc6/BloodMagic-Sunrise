@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "dfd",
+    "ase",
+    "dwd"
+  ],
+  "key": {
+    "a": "bloodmagic:airscribetool",
+    "d": "#c:gems/diamond",
+    "e": "bloodmagic:earthscribetool",
+    "f": "bloodmagic:firescribetool",
+    "s": "#c:rods/wooden",
+    "w": "bloodmagic:waterscribetool"
+  },
+  "result": {
+    "id": "bloodmagic:ritualdiviner"
+  }
+}

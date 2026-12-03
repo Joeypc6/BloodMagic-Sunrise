@@ -1,0 +1,16 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "bloodmagic:hidden_knowledge_anointment",
+    "bloodmagic:strong_tau",
+    "bloodmagic:sand_hellforged",
+    "minecraft:glow_berries",
+    "minecraft:enchanted_book"
+  ],
+  "output": {
+    "id": "bloodmagic:hidden_knowledge_anointment_3"
+  },
+  "syphon": 2000,
+  "ticks": 100,
+  "upgradeLevel": 4
+}

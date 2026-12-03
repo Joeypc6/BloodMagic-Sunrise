@@ -1,0 +1,12 @@
+{
+  "type": "bloodmagic:soulforge",
+  "input0": "minecraft:shears",
+  "input1": "#c:stones",
+  "input2": "bloodmagic:infusedslate",
+  "input3": "#c:ingots/iron",
+  "output": {
+    "id": "bloodmagic:sanguinereverter"
+  },
+  "minimumDrain": 350.0,
+  "drain": 30.0
+}

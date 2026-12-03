@@ -1,0 +1,15 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "minecraft:coal",
+    "minecraft:coal",
+    "minecraft:flint"
+  ],
+  "output": {
+    "id": "bloodmagic:coalsand",
+    "count": 4
+  },
+  "syphon": 400,
+  "ticks": 200,
+  "upgradeLevel": 1
+}

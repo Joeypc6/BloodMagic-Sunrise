@@ -1,0 +1,17 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "bloodmagic:tauoil",
+    "#c:dusts/hellforged",
+    "minecraft:glow_berries",
+    "bloodmagic:saltpeter",
+    "#c:dusts/sulfur",
+    "bloodmagic:watersigil"
+  ],
+  "output": {
+    "id": "bloodmagic:advancedcuttingfluid"
+  },
+  "syphon": 4100,
+  "ticks": 200,
+  "upgradeLevel": 4
+}

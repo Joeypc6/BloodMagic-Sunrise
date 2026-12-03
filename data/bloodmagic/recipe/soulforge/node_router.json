@@ -1,0 +1,12 @@
+{
+  "type": "bloodmagic:soulforge",
+  "input0": "#c:rods/wooden",
+  "input1": "bloodmagic:reinforcedslate",
+  "input2": "#c:gems/lapis",
+  "input3": "#c:gems/lapis",
+  "output": {
+    "id": "bloodmagic:noderouter"
+  },
+  "minimumDrain": 400.0,
+  "drain": 5.0
+}

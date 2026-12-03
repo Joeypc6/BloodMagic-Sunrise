@@ -1,0 +1,15 @@
+{
+  "type": "bloodmagic:arc",
+  "input": "#minecraft:beds",
+  "inputsize": 1,
+  "tool": "#bloodmagic:arc/hydrate",
+  "output": {
+    "id": "minecraft:white_bed"
+  },
+  "consumeingredient": false,
+  "addedoutput": [],
+  "inputFluid": {
+    "fluid": "minecraft:water",
+    "amount": 333
+  }
+}

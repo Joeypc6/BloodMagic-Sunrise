@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "RsR",
+    "GrG",
+    "ReR"
+  ],
+  "key": {
+    "G": "#c:dusts/glowstone",
+    "R": "#c:dusts/redstone",
+    "e": {
+      "neoforge:ingredient_type": "bloodmagic:bloodorb",
+      "orb_tier": 4
+    },
+    "r": "bloodmagic:blankrune",
+    "s": "bloodmagic:demonslate"
+  },
+  "result": {
+    "id": "bloodmagic:chargingrune"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "bloodmagic:bow_power_anointment",
+    "bloodmagic:tauoil",
+    "#c:ingots/iron",
+    "minecraft:bow"
+  ],
+  "output": {
+    "id": "bloodmagic:bow_power_anointment_l"
+  },
+  "syphon": 1000,
+  "ticks": 100,
+  "upgradeLevel": 3
+}

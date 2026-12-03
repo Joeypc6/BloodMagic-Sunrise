@@ -1,0 +1,12 @@
+{
+  "type": "bloodmagic:arc",
+  "input": "#c:ores/netherite_scrap",
+  "inputsize": 1,
+  "tool": "#bloodmagic:arc/cuttingfluid",
+  "output": {
+    "id": "bloodmagic:sand_netherite",
+    "count": 2
+  },
+  "consumeingredient": false,
+  "addedoutput": []
+}

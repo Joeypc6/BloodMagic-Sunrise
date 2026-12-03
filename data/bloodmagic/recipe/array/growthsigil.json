@@ -1,0 +1,9 @@
+{
+  "type": "bloodmagic:array",
+  "texture": "bloodmagic:textures/models/alchemyarrays/growthsigil.png",
+  "baseinput": "bloodmagic:reagentgrowth",
+  "addedinput": "bloodmagic:reinforcedslate",
+  "output": {
+    "id": "bloodmagic:growthsigil"
+  }
+}

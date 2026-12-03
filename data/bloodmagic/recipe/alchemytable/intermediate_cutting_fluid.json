@@ -1,0 +1,19 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "bloodmagic:tauoil",
+    "#c:dusts/glowstone",
+    "#c:gunpowders",
+    "minecraft:sugar",
+    "#c:dusts/sulfur",
+    {
+      "neoforge:ingredient_type": "bloodmagic:water_bottle"
+    }
+  ],
+  "output": {
+    "id": "bloodmagic:intermediatecuttingfluid"
+  },
+  "syphon": 2000,
+  "ticks": 200,
+  "upgradeLevel": 3
+}

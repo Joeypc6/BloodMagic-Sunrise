@@ -1,0 +1,12 @@
+{
+  "type": "bloodmagic:soulforge",
+  "input0": "bloodmagic:corrosivecrystal",
+  "input1": "bloodmagic:corrosivecrystal",
+  "input2": "bloodmagic:corrosivecrystal",
+  "input3": "bloodmagic:corrosivecrystal",
+  "output": {
+    "id": "bloodmagic:corrosivedemoncrystal"
+  },
+  "minimumDrain": 1200.0,
+  "drain": 100.0
+}

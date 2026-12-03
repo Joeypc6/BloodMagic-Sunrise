@@ -1,0 +1,5 @@
+{
+  "type": "bloodmagic:livingdowngrade",
+  "input": "minecraft:glass_bottle",
+  "resource": "bloodmagic:quenched"
+}

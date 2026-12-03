@@ -1,0 +1,16 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "bloodmagic:looting_anointment",
+    "bloodmagic:strong_tau",
+    "bloodmagic:sand_hellforged",
+    "minecraft:glow_berries",
+    "#c:gems/lapis"
+  ],
+  "output": {
+    "id": "bloodmagic:looting_anointment_3"
+  },
+  "syphon": 2000,
+  "ticks": 100,
+  "upgradeLevel": 4
+}

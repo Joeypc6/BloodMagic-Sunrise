@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:obsidian",
+    "minecraft:obsidian",
+    "minecraft:obsidian",
+    "minecraft:obsidian",
+    {
+      "neoforge:ingredient_type": "bloodmagic:bloodorb",
+      "orb_tier": 5
+    }
+  ],
+  "result": {
+    "id": "bloodmagic:obsidianbrickpath",
+    "count": 4
+  }
+}

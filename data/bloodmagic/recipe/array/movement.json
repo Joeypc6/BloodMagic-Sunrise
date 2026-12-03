@@ -1,0 +1,9 @@
+{
+  "type": "bloodmagic:array",
+  "texture": "bloodmagic:textures/models/alchemyarrays/movementarray.png",
+  "baseinput": "minecraft:feather",
+  "addedinput": "#c:dusts/redstone",
+  "output": {
+    "id": "minecraft:bedrock"
+  }
+}

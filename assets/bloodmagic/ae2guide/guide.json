@@ -1,0 +1,87 @@
+{
+ "title": "Blood Magic",
+ "start": "index.md",
+ "recipe_types": [
+  "bloodmagic:altar",
+  "bloodmagic:alchemytable",
+  "bloodmagic:soulforge",
+  "bloodmagic:array",
+  "bloodmagic:arc",
+  "bloodmagic:flask_potionflasktransform"
+ ],
+ "recipe_layouts": {
+  "bloodmagic:flask_potionflasktransform": {
+   "machine": "bloodmagic:alchemytable",
+   "inputs": [
+    "input.0",
+    "input.1",
+    "input.2",
+    "input.3",
+    "input.4",
+    "input.5"
+   ],
+   "outputs": [
+    "output"
+   ]
+  },
+  "bloodmagic:altar": {
+   "machine": "bloodmagic:altar",
+   "inputs": [
+    "input"
+   ],
+   "outputs": [
+    "output"
+   ]
+  },
+  "bloodmagic:alchemytable": {
+   "machine": "bloodmagic:alchemytable",
+   "inputs": [
+    "input.0",
+    "input.1",
+    "input.2",
+    "input.3",
+    "input.4",
+    "input.5"
+   ],
+   "outputs": [
+    "output"
+   ]
+  },
+  "bloodmagic:soulforge": {
+   "machine": "bloodmagic:soulforge",
+   "inputs": [
+    "input0",
+    "input1",
+    "input2",
+    "input3"
+   ],
+   "outputs": [
+    "output"
+   ]
+  },
+  "bloodmagic:array": {
+   "machine": "bloodmagic:arcaneashes",
+   "inputs": [
+    "baseinput",
+    "addedinput"
+   ],
+   "outputs": [
+    "output"
+   ]
+  },
+  "bloodmagic:arc": {
+   "machine": "bloodmagic:alchemicalreactionchamber",
+   "inputs": [
+    "input",
+    "tool",
+    "inputFluid"
+   ],
+   "outputs": [
+    "output",
+    "addedoutput.0.output",
+    "addedoutput.1.output",
+    "outputFluid"
+   ]
+  }
+ }
+}

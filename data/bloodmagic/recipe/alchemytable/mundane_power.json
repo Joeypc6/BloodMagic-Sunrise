@@ -1,0 +1,15 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "bloodmagic:strong_tau",
+    "bloodmagic:simplecatalyst",
+    "#c:dusts/glowstone",
+    "#c:dusts/glowstone"
+  ],
+  "output": {
+    "id": "bloodmagic:mundanepowercatalyst"
+  },
+  "syphon": 1000,
+  "ticks": 100,
+  "upgradeLevel": 4
+}

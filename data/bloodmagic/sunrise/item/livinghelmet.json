@@ -1,0 +1,15 @@
+{
+  "template": "minecraft:iron_helmet",
+  "max_stack_size": 1,
+  "components": {
+    "minecraft:max_damage": 363,
+    "minecraft:repairable": {
+      "items": "bloodmagic:reagentbinding"
+    },
+    "minecraft:equippable": {
+      "slot": "head",
+      "asset_id": "bloodmagic:living",
+      "equip_sound": "minecraft:item.armor.equip_iron"
+    }
+  }
+}

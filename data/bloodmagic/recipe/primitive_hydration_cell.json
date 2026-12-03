@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "csc",
+    "cBc",
+    "coc"
+  ],
+  "key": {
+    "B": "minecraft:water_bucket",
+    "c": "#c:cobblestones",
+    "o": {
+      "neoforge:ingredient_type": "bloodmagic:bloodorb",
+      "orb_tier": 3
+    },
+    "s": "bloodmagic:blankslate"
+  },
+  "result": {
+    "id": "bloodmagic:primitive_hydration_cell"
+  }
+}

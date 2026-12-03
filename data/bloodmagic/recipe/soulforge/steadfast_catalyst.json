@@ -1,0 +1,12 @@
+{
+  "type": "bloodmagic:soulforge",
+  "input0": "#c:crops/nether_wart",
+  "input1": "bloodmagic:tauoil",
+  "input2": "#c:dusts/sulfur",
+  "input3": "minecraft:pumpkin_seeds",
+  "output": {
+    "id": "bloodmagic:steadfastcatalyst"
+  },
+  "minimumDrain": 400.0,
+  "drain": 20.0
+}

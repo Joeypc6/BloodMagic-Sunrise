@@ -1,0 +1,9 @@
+{
+  "type": "bloodmagic:array",
+  "texture": "bloodmagic:textures/models/alchemyarrays/sunarray.png",
+  "baseinput": "minecraft:coal",
+  "addedinput": "minecraft:coal",
+  "output": {
+    "id": "minecraft:bedrock"
+  }
+}

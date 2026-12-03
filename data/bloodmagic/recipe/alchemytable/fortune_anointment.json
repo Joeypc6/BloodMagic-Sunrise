@@ -1,0 +1,15 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "bloodmagic:slate_vial",
+    "#c:crops/nether_wart",
+    "#c:dusts/redstone",
+    "#c:dusts/coal"
+  ],
+  "output": {
+    "id": "bloodmagic:fortune_anointment"
+  },
+  "syphon": 500,
+  "ticks": 100,
+  "upgradeLevel": 1
+}

@@ -1,0 +1,15 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    "bloodmagic:holy_water_anointment",
+    "bloodmagic:tauoil",
+    "minecraft:glistering_melon_slice",
+    "#c:gems/quartz"
+  ],
+  "output": {
+    "id": "bloodmagic:holy_water_anointment_l"
+  },
+  "syphon": 1000,
+  "ticks": 100,
+  "upgradeLevel": 3
+}
