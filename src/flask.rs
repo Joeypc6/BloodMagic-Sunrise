@@ -399,7 +399,7 @@ pub fn throw(host: &mut dyn ServerHost, player: u128, hand: Hand, lingering: boo
     let (yr, pr) = (f64::from(rot[0]).to_radians(), f64::from(pitch).to_radians());
     // shootFromRotation(..., -20, 0.5, 1): the direction, times 0.5, with the thrower's motion added.
     let dir = [-yr.sin() * pr.cos(), -pr.sin(), yr.cos() * pr.cos()];
-    let own = e.velocity(&*host).unwrap_or([0.0, 0.0, 0.0]);
+    let own = e.delta_movement(&*host).unwrap_or([0.0, 0.0, 0.0]);
     let speed = 0.5;
     let spread = |v: f64| v + 0.0172275 * (next_double() * 2.0 - 1.0);
     let motion = [spread(dir[0]) * speed + own[0], spread(dir[1]) * speed + if e.on_ground(&*host).unwrap_or(false) { 0.0 } else { own[1] }, spread(dir[2]) * speed + own[2]];

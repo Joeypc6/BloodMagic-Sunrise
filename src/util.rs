@@ -7,6 +7,16 @@ use std::sync::{Mutex, OnceLock};
 
 pub type Pos = [i32; 3];
 
+/// Updates server-side motion and queues the packet for trackers and the player's own client.
+pub fn set_synced_delta_movement(
+    host: &mut dyn ServerHost,
+    entity: EntityRef,
+    movement: [f64; 3],
+) -> Result<(), MoveWriteError> {
+    entity.set_delta_movement(host, movement)?;
+    entity.sync_velocity(host)
+}
+
 pub fn java(s: &str) -> JavaString {
     JavaString::from(s)
 }

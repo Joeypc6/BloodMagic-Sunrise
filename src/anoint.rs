@@ -466,8 +466,8 @@ pub fn arrow_shot(host: &mut dyn ServerHost, arrow: EntityRef) {
         let velocity = level_of(&entries, "bloodmagic:bow_velocity");
         if velocity > 0 {
             let m = bonus("bloodmagic:bow_velocity", "multiplier", velocity);
-            if let Some(v) = arrow.velocity(&*host) {
-                let _ = arrow.set_velocity(host, [v[0] * m, v[1] * m, v[2] * m]);
+            if let Some(v) = arrow.delta_movement(&*host) {
+                let _ = crate::util::set_synced_delta_movement(host, arrow, [v[0] * m, v[1] * m, v[2] * m]);
             }
             if let Some(d) = projectile.base_damage(&*host) {
                 let _ = projectile.set_base_damage(host, d / m);

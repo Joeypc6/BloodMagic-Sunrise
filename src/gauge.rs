@@ -21,7 +21,10 @@ const BARS: &str = "bloodmagic:gui/bars";
 static VIEW: OnceLock<AttachmentKey<Compound>> = OnceLock::new();
 static GAUGE_KEY: OnceLock<ItemKey> = OnceLock::new();
 
-const CODEC: AttachmentCodec<Compound> = AttachmentCodec { encode: |c| Ok(c.clone()), decode: |c| Ok(c.clone()) };
+const CODEC: AttachmentSyncCodec<Compound> = AttachmentSyncCodec {
+    encode: |c, _, _| Ok(Some(c.clone())),
+    decode: |c, _| Ok(c.clone()),
+};
 
 pub fn register(r: &mut dyn Registrar) {
     let _ = GAUGE_KEY.set(r.item_key(GAUGE));

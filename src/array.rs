@@ -456,12 +456,12 @@ fn collide(host: &mut dyn ServerHost, e: EntityRef, special: Special, rotation: 
                 2 => [0.0, up, -speed],
                 _ => [speed, up, 0.0],
             };
-            let _ = e.set_velocity(host, v);
+            let _ = crate::util::set_synced_delta_movement(host, e, v);
         }
         Special::Updraft => {
             let up = 1.0 + 0.1 * f64::from(glowstone) + 0.05 * f64::from(second);
             let _ = e.reset_fall_distance(host);
-            let _ = e.set_velocity(host, [0.0, up, 0.0]);
+            let _ = crate::util::set_synced_delta_movement(host, e, [0.0, up, 0.0]);
         }
         Special::Spike => {
             if host.living(e).is_some() {
@@ -471,11 +471,11 @@ fn collide(host: &mut dyn ServerHost, e: EntityRef, special: Special, rotation: 
         Special::Bounce => {
             if e.is_shift_key_down(&*host).unwrap_or(false) {
                 let _ = e.reset_fall_distance(host);
-            } else if let Some(v) = e.velocity(&*host)
+            } else if let Some(v) = e.delta_movement(&*host)
                 && v[1] < 0.0
             {
                 let k = if host.living(e).is_some() { 1.0 } else { 0.8 };
-                let _ = e.set_velocity(host, [v[0], -v[1] * k, v[2]]);
+                let _ = crate::util::set_synced_delta_movement(host, e, [v[0], -v[1] * k, v[2]]);
                 let _ = e.reset_fall_distance(host);
             }
         }

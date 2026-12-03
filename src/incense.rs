@@ -175,7 +175,10 @@ pub struct Keys {
 
 pub static KEYS: OnceLock<Keys> = OnceLock::new();
 
-const INCENSE_CODEC: AttachmentCodec<Compound> = AttachmentCodec { encode: |c| Ok(c.clone()), decode: |c| Ok(c.clone()) };
+const INCENSE_CODEC: AttachmentCodec<Compound> = AttachmentCodec {
+    encode: |c, _| Ok(Some(c.clone())),
+    decode: |c, _| Ok(c.clone()),
+};
 
 pub fn register(r: &mut dyn Registrar) {
     let Ok(incense) = r.register_attachment_type(AttachmentDescriptor::new("bloodmagic:incense", Compound::new).serialize(INCENSE_CODEC)) else {

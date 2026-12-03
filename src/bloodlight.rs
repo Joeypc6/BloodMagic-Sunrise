@@ -103,7 +103,7 @@ fn throw(host: &mut dyn ServerHost, p: PlayerRef) -> Option<EntityRef> {
     // Projectile.shoot's inaccuracy: a triangle spread of 0.0172275 a component.
     let spread = |_: usize| (next_double() - next_double()) * 0.0172275;
     let mut v: [f64; 3] = std::array::from_fn(|i| (dir[i] / len + spread(i)) * 1.5);
-    if let Some(m) = e.velocity(&*host) {
+    if let Some(m) = e.delta_movement(&*host) {
         v[0] += m[0];
         v[2] += m[2];
         if !e.on_ground(&*host).unwrap_or(true) {

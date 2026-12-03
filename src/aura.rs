@@ -86,7 +86,10 @@ pub fn fill_to_max(h: &mut Holder, t: WillType, amount: f64, max: f64, do_fill: 
 
 static CHUNK_WILL: OnceLock<AttachmentKey<Compound>> = OnceLock::new();
 
-const CODEC: AttachmentCodec<Compound> = AttachmentCodec { encode: |c| Ok(c.clone()), decode: |c| Ok(c.clone()) };
+const CODEC: AttachmentCodec<Compound> = AttachmentCodec {
+    encode: |c, _| Ok(Some(c.clone())),
+    decode: |c, _| Ok(c.clone()),
+};
 
 pub fn register(r: &mut dyn Registrar) {
     if let Ok(key) = r.register_attachment_type(AttachmentDescriptor::new("bloodmagic:will", Compound::new).serialize(CODEC)) {

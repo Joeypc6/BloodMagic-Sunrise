@@ -89,7 +89,10 @@ pub(crate) fn keys() -> Option<&'static Keys> {
 /// The overworld attachment that keeps the networks (BMWorldSavedData's "BloodMagic-SoulNetworks").
 static NETWORK_DATA: OnceLock<AttachmentKey<Compound>> = OnceLock::new();
 
-const NETWORK_CODEC: AttachmentCodec<Compound> = AttachmentCodec { encode: |c| Ok(c.clone()), decode: |c| Ok(c.clone()) };
+const NETWORK_CODEC: AttachmentCodec<Compound> = AttachmentCodec {
+    encode: |c, _| Ok(Some(c.clone())),
+    decode: |c, _| Ok(c.clone()),
+};
 
 #[derive(Default)]
 struct Mod;

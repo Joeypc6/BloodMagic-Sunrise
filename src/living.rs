@@ -619,10 +619,10 @@ pub fn storm_trooper(host: &mut dyn ServerHost, projectile: EntityRef, owner: u3
     if jiggle <= 0.0 {
         return;
     }
-    let Some(v) = projectile.velocity(&*host) else { return };
+    let Some(v) = projectile.delta_movement(&*host) else { return };
     let m = jiggle * (v[0] * v[0] + v[1] * v[1] + v[2] * v[2]).sqrt();
     let r = |c: f64| c + 2.0 * (next_double() - 0.5) * m;
-    let _ = projectile.set_velocity(host, [r(v[0]), r(v[1]), r(v[2])]);
+    let _ = crate::util::set_synced_delta_movement(host, projectile, [r(v[0]), r(v[1]), r(v[2])]);
 }
 
 /// The damage types of DamageTypeTags.IS_PROJECTILE.

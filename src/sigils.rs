@@ -517,7 +517,7 @@ fn air_sigil(host: &mut dyn ServerHost, p: PlayerRef, stack: &ItemStack, cost: i
     let entity = p.entity();
     let player = entity.uuid(host)?;
     if !was_unusable && let Some(look) = entity.view_vector(&*host) {
-        let _ = entity.set_velocity(host, [look[0] * 1.7, look[1] * 1.7, look[2] * 1.7]);
+        let _ = crate::util::set_synced_delta_movement(host, entity, [look[0] * 1.7, look[1] * 1.7, look[2] * 1.7]);
     }
     if let (Some(level), Some(at)) = (p.level(&*host), entity.position(&*host)) {
         level.play_sound(host, "minecraft:block.fire.extinguish", at, SoundSource::Blocks, 0.5, orbs::hiss_pitch(), None);

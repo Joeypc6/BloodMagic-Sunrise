@@ -200,7 +200,7 @@ pub fn entity_tick(host: &mut dyn ServerHost, id: u32) {
     let watching_more = heavy.is_some() || bounce.is_some() || flight.is_some() || cloak.is_some() || passivity.is_some();
     // The maps the host-less hooks read.
     if heavy.is_some() || bounce.is_some() {
-        let vy = e.velocity(&*host).map_or(0.0, |v| v[1]);
+        let vy = e.delta_movement(&*host).map_or(0.0, |v| v[1]);
         let sneaking = e.is_shift_key_down(&*host).unwrap_or(false);
         with(&FALLS, |m| m.insert(id, (heavy.as_ref().map_or(0, |h| h.amplifier + 1), bounce.is_some(), vy, sneaking)));
     } else {
@@ -216,14 +216,14 @@ pub fn entity_tick(host: &mut dyn ServerHost, id: u32) {
         with(&PASSIVE, |s| s.remove(&id));
     }
     if let Some(speed) = with(&BOUNCES, |m| m.remove(&id))
-        && let Some(v) = e.velocity(&*host)
+        && let Some(v) = e.delta_movement(&*host)
     {
-        let _ = e.set_velocity(host, [v[0], speed, v[2]]);
+        let _ = crate::util::set_synced_delta_movement(host, e, [v[0], speed, v[2]]);
     }
     if let Some(h) = &heavy
-        && let Some(v) = e.velocity(&*host)
+        && let Some(v) = e.delta_movement(&*host)
     {
-        let _ = e.set_velocity(host, [v[0], v[1] - 0.03 * f64::from(h.amplifier + 1), v[2]]);
+        let _ = crate::util::set_synced_delta_movement(host, e, [v[0], v[1] - 0.03 * f64::from(h.amplifier + 1), v[2]]);
     }
     // Flight: the player may fly while it lasts (PotionFlight's add/remove).
     if let Some(p) = e.uuid(host).and_then(|u| host.player(u)) {

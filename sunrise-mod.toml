@@ -11,8 +11,9 @@ side = "both"
 
 [native]
 game = "26.3"
-# Pinned to the local developer build of Sunrise main (8207f6d6aa, rollup 264, + #6984 tick fix; pin 54595dff31).
-sunrise = "54595dff3166aa779944dc17346e130f90ec637d"
+# Pinned to Sunrise Dev 2026-12-02 (814d486).
+sunrise = "814d486a73389a36d02a4e5b1e04e43edd13a439"
+mixins = "e59da9094f0c2fdda6c627fe9eff22dec6a906f0"
 
 
 [dependencies]

@@ -1752,7 +1752,7 @@ fn speed(host: &mut dyn ServerHost, level: LevelRef, pos: Pos, state: &MasterSta
             steadfast -= 0.05;
             drained[4] += 0.05;
         }
-        let _ = e.set_velocity(host, [x, up, z]);
+        let _ = crate::util::set_synced_delta_movement(host, e, [x, up, z]);
     }
     let types = [WillType::Default, WillType::Corrosive, WillType::Destructive, WillType::Vengeful, WillType::Steadfast];
     for (t, d) in types.into_iter().zip(drained) {
@@ -2425,9 +2425,9 @@ fn jumping(host: &mut dyn ServerHost, level: LevelRef, pos: Pos, state: &MasterS
         if e.is_shift_key_down(&*host).unwrap_or(false) {
             continue;
         }
-        let v = e.velocity(&*host).unwrap_or([0.0; 3]);
+        let v = e.delta_movement(&*host).unwrap_or([0.0; 3]);
         effects += 1;
-        let _ = e.set_velocity(host, [v[0], up, v[2]]);
+        let _ = crate::util::set_synced_delta_movement(host, e, [v[0], up, v[2]]);
     }
     effects
 }

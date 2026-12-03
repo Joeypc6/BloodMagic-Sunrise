@@ -351,8 +351,8 @@ fn area_attack(host: &mut dyn ServerHost, player: u128, t: WillType, level: i32,
     }
     if hit {
         if knock > 0.0 {
-            if let Some(v) = me.velocity(&*host) {
-                let _ = me.set_velocity(host, [v[0] * 0.6, v[1], v[2] * 0.6]);
+            if let Some(v) = me.delta_movement(&*host) {
+                let _ = crate::util::set_synced_delta_movement(host, me, [v[0] * 0.6, v[1], v[2] * 0.6]);
             }
             let _ = me.set_sprinting(host, false);
         }
