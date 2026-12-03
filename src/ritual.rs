@@ -915,7 +915,8 @@ pub fn forget_world() {
 /// TileMasterRitualStone.onUpdate on the server, with performRitual.
 pub fn tick(host: &mut dyn ServerHost, level: LevelRef, pos: Pos, fields: &mut item::containers::ModBlockEntityFields) {
     let mut state = MasterState::read(&fields.nbt);
-    let powered = level.has_neighbor_signal(&*host, pos);
+    let can_react_to_redstone = state.active || (state.redstoned && state.ritual.is_some());
+    let powered = can_react_to_redstone && level.has_neighbor_signal(&*host, pos);
     if let Update::Perform(ritual) = update(&mut state, powered) {
         // checkValidRitual in its turn, or the ritual stops (BREAK_STONE).
         let stone = |at: Pos| rune_at(&*host, level, offset(pos, at));

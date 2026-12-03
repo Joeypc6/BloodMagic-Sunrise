@@ -50,7 +50,6 @@ mod table;
 mod sentient;
 mod tiers;
 mod util;
-mod probe;
 mod will;
 
 use crate::util::*;
@@ -2126,22 +2125,19 @@ fn tick_on_fields<F: FnOnce(&mut dyn ServerHost, LevelRef, Pos, &mut item::conta
     subject: &mut BlockEntityScope<'_>,
     tick: F,
 ) {
-    let name = probe::on().then(std::any::type_name::<F>).unwrap_or("");
-    let Some((handle, level, pos, before)) = probe::time(name, "1 read", || {
+    let Some((handle, level, pos, before)) =
         subject.with_view(|view| (view.handle(), view.level(), view.position(), fields_of(&view)))
-    }) else {
+    else {
         return;
     };
-    let mut after = probe::time(name, "2 clone", || before.clone());
-    probe::time(name, "3 tick", || tick(subject.host(), level, pos, &mut after));
-    if probe::time(name, "4 compare", || after == before) {
+    let mut after = before.clone();
+    tick(subject.host(), level, pos, &mut after);
+    if after == before {
         return;
     }
-    probe::time(name, "5 write", || {
-        if subject.with_view(|mut view| write_fields(&mut view, &before, &after)) == Some(true) {
-            let _ = handle.set_changed(subject.host());
-        }
-    });
+    if subject.with_view(|mut view| write_fields(&mut view, &before, &after)) == Some(true) {
+        let _ = handle.set_changed(subject.host());
+    }
 }
 
 fn fields_of(view: &BlockEntityView<'_>) -> item::containers::ModBlockEntityFields {

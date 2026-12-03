@@ -2,7 +2,7 @@ summary = "Early Access: Blood Magic on Sunrise. Sacrifice, the Blood Altar, sig
 description = """
 **Early Access.** Most of Blood Magic is here and playable; the gaps are listed below and will close in later updates.
 
-A port of [Blood Magic](https://github.com/WayofTime/BloodMagic) by WayofTime and contributors to [Sunrise](https://playsunrise.net) (Minecraft Java 26.3). One native mod on Sunrise's mod API: the code is a rewrite, checked against the original 1.20.1 release; the textures, models, sounds, recipes, language files and guide text are the original mod's (CC BY 4.0). See `LICENSE` and `NOTICE`.
+A port of [Blood Magic](https://github.com/WayofTime/BloodMagic) by WayofTime and contributors to [Sunrise](https://playsunrise.net) (Minecraft Java 26.3). One native mod on Sunrise's mod API: the code is a rewrite, checked against the original 1.20.1 release; the textures, models, sounds, recipes, language files and guide text are the original mod's ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). See `NOTICE` for credits and changes.
 
 What it has:
 

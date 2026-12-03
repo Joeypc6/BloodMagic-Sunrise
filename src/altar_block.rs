@@ -19,7 +19,10 @@ pub const ALTAR: &str = "bloodmagic:altar";
 
 /// The altar's saved fields, in the block entity's compound (TileAltar's `bloodAltar` tag).
 pub fn altar_of(nbt: &Compound) -> Altar {
-    Altar::read(&get_c(nbt, "bloodAltar").unwrap_or_default())
+    match nbt.get(&java("bloodAltar")) {
+        Some(Tag::Compound(tag)) => Altar::read(tag),
+        _ => Altar::default(),
+    }
 }
 
 pub fn store(nbt: &mut Compound, altar: &Altar) {
@@ -198,8 +201,7 @@ impl AltarAt<'_> {
 
 impl AltarWorld for AltarAt<'_> {
     fn held(&mut self) -> Held {
-        let stack = self.slot().cloned();
-        held(&*self.host, stack.as_ref())
+        held(&*self.host, self.slot())
     }
 
     fn structure(&mut self) -> (Tier, Upgrades) {
@@ -276,16 +278,16 @@ pub fn tick(host: &mut dyn ServerHost, level: LevelRef, pos: Pos, fields: &mut M
         fields.items.push(None);
     }
     let dimension = host.dimension().to_owned();
-    let mut altar = crate::probe::time("altar", "a parse", || altar_of(&fields.nbt));
+    let mut altar = altar_of(&fields.nbt);
     let mut world = AltarAt { host, level, pos, dimension: dimension.clone(), fields, sync: false };
     let key = (dimension.clone(), pos);
     altar.recipe = with_shared(|s| s.recipes.get(&key).cloned());
-    crate::probe::time("altar", "b update", || altar.update(&mut world));
+    altar.update(&mut world);
     keep_recipe(key, &altar);
-    let signal = crate::probe::time("altar", "c analog", || analog(&mut world, &altar));
-    crate::probe::time("altar", "d store", || store(&mut world.fields.nbt, &altar));
+    let signal = analog(&mut world, &altar);
+    store(&mut world.fields.nbt, &altar);
     // The item on the altar, for the client to draw: a change (a right click, a hopper, a craft) is sent.
-    let item = crate::probe::time("altar", "e render", || render_item(&*world.host, world.slot()));
+    let item = render_item(&*world.host, world.slot());
     if world.fields.nbt.get(&java(RENDER_ITEM)) != Some(&item) {
         world.fields.nbt.insert(java(RENDER_ITEM), item);
         world.sync = true;
@@ -357,12 +359,15 @@ fn keep_recipe(key: (String, Pos), altar: &Altar) {
 /// BlockAltar.getAnalogOutputSignal: the redstone mode from the block below (bloodstone: the orb's network; a
 /// redstone lamp: none), then getAnalogSignalStrength.
 fn analog(world: &mut AltarAt<'_>, altar: &Altar) -> i32 {
-    let below = block_id(&*world.host, world.level, offset(world.pos, [0, -1, 0])).unwrap_or_default();
-    let mode = match below.as_str() {
-        "bloodmagic:largebloodstonebrick" | "bloodmagic:bloodstonebrick" => 1,
-        "minecraft:redstone_lamp" => 2,
+    let below = offset(world.pos, [0, -1, 0]);
+    let mode = match world.level.block(&*world.host, below).and_then(|block| block.id(&*world.host)) {
+        Some("bloodmagic:largebloodstonebrick" | "bloodmagic:bloodstonebrick") => 1,
+        Some("minecraft:redstone_lamp") => 2,
         _ => 0,
     };
+    if mode != 1 {
+        return altar.analog_signal(mode, None);
+    }
     let orb = match world.held() {
         Held::Orb { capacity, owner: Some(owner), .. } => Some((world.network_essence(owner), capacity)),
         _ => None,
