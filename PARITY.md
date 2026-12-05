@@ -4,9 +4,9 @@ Audited 2026-12-05 against Blood Magic 3.3.8 for Minecraft 1.20.1 (WayofTime). T
 
 Status: **Same** works as in Java (shown in game); **Differs** works differently (how is said); **Missing** not in the port; **Engine-blocked** needs a Sunrise API; **Untested** in the port but with no in-game evidence yet.
 
-**Parity: 3%** (15 of 518 rows Same).
+**Parity: 3%** (15 of 519 rows Same).
 
-Counts: Same 15, Differs 7, Missing 56, Engine-blocked 0, Untested 440.
+Counts: Same 15, Differs 6, Missing 56, Engine-blocked 2, Untested 440.
 
 | Kind | Feature | Status | Basis |
 |---|---|---|---|
@@ -324,7 +324,7 @@ Counts: Same 15, Differs 7, Missing 56, Engine-blocked 0, Untested 440.
 | Item | Standard Item Filter (`bloodmagic:itemrouterfilterexact`) | Same | routing moved only the filtered item |
 | Item | Mod Item Filter (`bloodmagic:itemrouterfiltermoditems`) | Untested | registered with model, texture and recipes; no in-game check recorded |
 | Item | Tag Item Filter (`bloodmagic:itemrouterfilteroredict`) | Untested | registered with model, texture and recipes; no in-game check recorded |
-| Item | Lava Crystal (`bloodmagic:lavacrystal`) | Differs | not a furnace fuel: Sunrise has no fuel hook yet |
+| Item | Lava Crystal (`bloodmagic:lavacrystal`) | Engine-blocked | not a furnace fuel: Sunrise has no per-stack burn time that can drain LP ([sunrise#8076](https://github.com/sunrise-org/sunrise/issues/8076)) |
 | Item | Lava Sigil (`bloodmagic:lavasigil`) | Untested | registered with model, texture and recipes; no in-game check recorded |
 | Item | Bucket of Life (`bloodmagic:life_essence_bucket`) | Untested | registered with model, texture and recipes; no in-game check recorded |
 | Item | Living Boots (`bloodmagic:livingboots`) | Untested | registered with model, texture and recipes; no in-game check recorded |
@@ -509,6 +509,7 @@ Counts: Same 15, Differs 7, Missing 56, Engine-blocked 0, Untested 440.
 | Mechanic | Living Armour Elytra upgrade | Missing | not ported |
 | Mechanic | Living Armour jump bonuses | Missing | not ported |
 | Mechanic | Living Armour tome combining recipe | Missing | not ported |
+| Mechanic | Fire Fuse, Soft Fall and Sacrificial Lamb effects | Engine-blocked | an effect tick cannot change the world yet ([sunrise#8067](https://github.com/sunrise-org/sunrise/issues/8067)); they run through other hooks as a workaround |
 | Mechanic | Teleposer and Teleposition sigil | Untested | ported; no in-game check recorded |
 | Mechanic | Sigils (other than Divination) | Untested | ported; no in-game check recorded |
 | Mechanic | Sigil of Holding model showing the selected sigil | Differs | the model does not change with the selected sigil |
