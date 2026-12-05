@@ -1,5 +1,14 @@
 # Release notes
 
+## 3.3.8-alpha.2
+
+For [Sunrise Dev 814d486](https://github.com/sunrise-org/sunrise/releases/tag/dev-2026-12-02-814d486).
+
+- The Divination and Seer's Sigil readouts now replace the previous readout in chat instead of adding a new line each use, as in Java.
+- Spectral blocks made by the Suppression sigil decay on scheduled block ticks; blocks saved by the previous version keep their remaining time.
+- The life essence fluid names its world block explicitly, so saved worlds keep their life essence.
+- The project page and [PARITY.md](PARITY.md) list every feature with its status and the known issues, with links to the Sunrise issues for the Lava Crystal fuel (sunrise#8076) and the effect ticks (sunrise#8067).
+
 ## 3.3.8-alpha.1
 
 First public alpha for [Sunrise Dev 814d486](https://github.com/sunrise-org/sunrise/releases/tag/dev-2026-12-02-814d486), based on the gameplay-tested source at `628b3430df87ec4c2ece0f446a13a95636edaa91`. The Blood Altar crafted a Blank Slate, orb binding and Soul Network LP survived a restart, Full Spring paused and resumed with redstone, and item routing and the Alchemical Reaction Chamber worked across a reload.

@@ -255,19 +255,14 @@ ITEMS = {
                           "components": {"minecraft:max_damage": 40, "minecraft:damage": 0}}
        for e in ("air", "fire", "water", "earth", "dusk")},
 }
-# BloodMagicFluids.LIFE_ESSENCE_FLUID: a world fluid with a bucket. Sunrise names its block and bucket from the fluid's
-# id (bloodmagic:life_essence_fluid, bloodmagic:life_essence_fluid_bucket); the Java ids were life_essence_block and
-# life_essence_bucket (README, Workarounds kept).
-# The fluid's world block under Java's id `life_essence_block` (`world.block`, sunrise#6118, rollup 241 fdf9d341c1).
-# Off while the base is ba1f24e, whose tool refuses the field; set BM_FLUID_BLOCK_ID=1 once the base has it.
-FLUID_BLOCK_ID = os.environ.get("BM_FLUID_BLOCK_ID") == "1"
-FLUID_BLOCK = "life_essence_block" if FLUID_BLOCK_ID else "life_essence_fluid"
+# Keep the world block ID stored by existing Sunrise saves.
+FLUID_BLOCK = "life_essence_fluid"
 FLUIDS = {
     "life_essence_fluid": {
         "sprite": "bloodmagic:block/lifeessencestill",
         # FluidType: canConvertToSource(false), viscosity 1000 (the defaults otherwise).
         "viscosity": 1000,
-        "world": {"source_conversion": False, **({"block": f"{NS}:{FLUID_BLOCK}"} if FLUID_BLOCK_ID else {})},
+        "world": {"source_conversion": False, "block": f"{NS}:{FLUID_BLOCK}"},
     },
 }
 # The demon dungeon's decorative blocks (BloodMagicBlocks: DUNGEONBLOCKS and the DECORATIVE_* registers). Plain ones
@@ -409,9 +404,10 @@ MORE_EFFECTS = {
          "operation": "add_value"}]},
 }
 
-RENAMED = {"bloodmagic:life_essence_bucket": "bloodmagic:life_essence_fluid_bucket"}
-if not FLUID_BLOCK_ID:
-    RENAMED["bloodmagic:life_essence_block"] = "bloodmagic:life_essence_fluid"
+RENAMED = {
+    "bloodmagic:life_essence_block": f"{NS}:{FLUID_BLOCK}",
+    "bloodmagic:life_essence_bucket": "bloodmagic:life_essence_fluid_bucket",
+}
 
 PORTED = {f"{NS}:{n}" for n in list(BLOCKS) + list(ITEMS)} | {
     "bloodmagic:life_essence_fluid", "bloodmagic:life_essence_fluid_bucket", f"{NS}:{FLUID_BLOCK}"}

@@ -184,7 +184,7 @@ fn divination_of(host: &mut dyn ServerHost, p: PlayerRef, stack: &ItemStack, kin
             Text::translate(format!("{base}currentAltarCapacity"), vec![Text::literal(altar.capacity.to_string())]),
         ];
         altar_block::check_tier_at(host, level, hit.block);
-        send_no_spam(host, p, &lines);
+        send_readout(host, p, kind, &lines);
         return;
     }
     if let Some(hit) = hit
@@ -197,7 +197,7 @@ fn divination_of(host: &mut dyn ServerHost, p: PlayerRef, stack: &ItemStack, kin
             Text::translate(format!("{base}currentTranquility"), vec![Text::literal(shown.to_string())]),
             Text::translate(format!("{base}currentBonus"), vec![Text::literal(((100.0 * bonus) as i32).to_string())]),
         ];
-        send_no_spam(host, p, &lines);
+        send_readout(host, p, kind, &lines);
         return;
     }
     let Some(binding) = Binding::of(stack) else { return };
@@ -207,14 +207,49 @@ fn divination_of(host: &mut dyn ServerHost, p: PlayerRef, stack: &ItemStack, kin
         lines.push(Text::translate(format!("{base}otherNetwork"), vec![Text::literal(binding.name.clone())]));
     }
     lines.push(Text::translate(format!("{base}currentEssence"), vec![Text::literal(essence.to_string())]));
-    send_no_spam(host, p, &lines);
+    send_readout(host, p, kind, &lines);
 }
 
-/// ChatUtil.sendNoSpam: the lines in chat (Java also deletes its previous lines; see the README).
-fn send_no_spam(host: &mut dyn ServerHost, p: PlayerRef, lines: &[Text]) {
+pub const READOUT_CHANNEL: &str = "bloodmagic:sigil_readout";
+
+/// Optional negotiation keeps the readout available to peers without this channel.
+fn send_readout(host: &mut dyn ServerHost, p: PlayerRef, kind: Sigil, lines: &[Text]) {
+    use mod_api::wire::{Wire, Writer};
+    let mut writer = Writer::new();
+    u8::from(kind == Sigil::Seer).put(&mut writer);
+    lines.to_vec().put(&mut writer);
+    if writer.error().is_none()
+        && p.send_payload(host, &PayloadId(READOUT_CHANNEL.into()), PayloadBytes(writer.into_bytes())).is_ok()
+    {
+        return;
+    }
     for line in lines {
         let _ = p.tell(host, line.clone());
     }
+}
+
+pub fn receive_readout(cx: &mut dyn IPayloadContext, bytes: &[u8]) -> Result<(), PayloadHandleError> {
+    use mod_api::wire::Reader;
+    let (kind, body) = bytes.split_first().ok_or_else(|| PayloadHandleError::Failed("missing sigil kind".into()))?;
+    let tags = match kind {
+        0 => ["divination.0", "divination.1", "divination.2"],
+        1 => ["seer.0", "seer.1", "seer.2"],
+        _ => return Err(PayloadHandleError::Failed("unknown sigil kind".into())),
+    };
+    let lines = Reader::decode::<Vec<Text>>(body).map_err(|error| PayloadHandleError::Failed(error.to_string()))?;
+    if lines.is_empty() || lines.len() > tags.len() {
+        return Err(PayloadHandleError::Failed("invalid readout length".into()));
+    }
+    let host = cx.client_host().map_err(|error| PayloadHandleError::Failed(format!("{error:?}")))?;
+    let mut lines = lines.into_iter();
+    for tag in tags {
+        if let Some(line) = lines.next() {
+            let _ = host.chat_line_tagged(tag, line);
+        } else {
+            host.chat_remove_tagged(tag);
+        }
+    }
+    Ok(())
 }
 
 /// The block entity's fluid handler at `pos` from `side` (FluidUtil.getFluidHandler: block entities only).
@@ -442,8 +477,7 @@ fn fast_miner_update(host: &mut dyn ServerHost, p: PlayerRef) {
 }
 
 /// ItemSigilMagnetism.onSigilUpdate: the items and experience orbs within 5 blocks around (a box about the player's
-/// rounded position at feet minus eye height, as Java has it) touch the player. No API runs `playerTouch`, so they are
-/// moved onto the player, whose own pickup takes them (the same tick or the next; pickup delays still count).
+/// rounded position at feet minus eye height, as Java has it) touch the player.
 fn magnetism_update(host: &mut dyn ServerHost, p: PlayerRef) {
     let entity = p.entity();
     let (Some(level), Some(at), Some(eye)) = (p.level(&*host), entity.position(&*host), entity.eye_position(&*host)) else { return };

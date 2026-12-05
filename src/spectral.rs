@@ -5,9 +5,7 @@
 //! there from leaking. A spectral block is solid for 100 ticks, then leaking for 100, then gives its liquid back;
 //! the sigil's touch turns a leaking one solid again. Its upkeep is 400 LP every 5 seconds.
 //!
-//! Differences: Java's two stages are scheduled block ticks; the block entity counts them instead (`bmTicks`), and a
-//! refreshed block's solid stage starts anew. (sunrise#6215 now schedules ticks; moving to it is a later step.)
-//! The liquid is kept as its block id and `level` (Java: the whole state, `BlockState`).
+//! Scheduled ticks drive both decay stages. Refreshing a leaking block retains the pending tick as in Java.
 
 use crate::util::*;
 use mod_api::*;
@@ -46,11 +44,6 @@ fn create_or_refresh(host: &mut dyn ServerHost, level: LevelRef, pos: Pos) {
             && let Some(solid) = host.block_state_id("bloodmagic:spectral[spectral=solid]")
         {
             let _ = level.set_block(host, pos, solid, BlockUpdateFlags::from_bits_retain(0));
-            if let Some(entity) = host.block_entity(level, pos) {
-                let mut tag = Compound::new();
-                set_i(&mut tag, "bmTicks", 0);
-                let _ = entity.merge_data(host, tag);
-            }
         }
         return;
     }
@@ -60,38 +53,56 @@ fn create_or_refresh(host: &mut dyn ServerHost, level: LevelRef, pos: Pos) {
     if !liquid {
         return;
     }
-    let level_value = state.property(&states, "level").ok().flatten().unwrap_or("0").to_owned();
+    let Some(stored) = host.block_state_string(state) else { return };
     let Some(solid) = host.block_state_id("bloodmagic:spectral[spectral=solid]") else { return };
     if !matches!(level.set_block(host, pos, solid, BlockUpdateFlags::from_bits_retain(3)), Ok(true)) {
         return;
     }
     if let Some(entity) = host.block_entity(level, pos) {
         let mut tag = Compound::new();
-        set_s(&mut tag, "bmBlock", &format!("{id}[level={level_value}]"));
-        set_i(&mut tag, "bmTicks", 0);
+        set_s(&mut tag, "bmBlock", &stored);
+        if !schedule(host, level, pos, DECAY) {
+            set_i(&mut tag, "bmTicks", 0);
+        }
         let _ = entity.merge_data(host, tag);
     }
 }
 
-/// BlockSpectral.tick, counted by the block entity: solid to leaking, then the liquid back.
-pub fn tick(host: &mut dyn ServerHost, level: LevelRef, pos: Pos, fields: &mut item::containers::ModBlockEntityFields) {
-    let ticks = get_i(&fields.nbt, "bmTicks") + 1;
-    set_i(&mut fields.nbt, "bmTicks", ticks);
-    if ticks < DECAY {
-        return;
+fn schedule(host: &mut dyn ServerHost, level: LevelRef, pos: Pos, delay: i32) -> bool {
+    host.block_key(SPECTRAL).is_some_and(|block| {
+        level.schedule_block_tick(host, pos, block, delay, TickPriority::Normal) == Ok(true)
+    })
+}
+
+pub fn has_legacy_timer(nbt: &Compound) -> bool {
+    nbt.contains_key(&java("bmTicks"))
+}
+
+/// A spectral block loaded from a save with the old timer needs its first queued tick.
+pub fn migrate_timer(host: &mut dyn ServerHost, level: LevelRef, pos: Pos, fields: &mut item::containers::ModBlockEntityFields) {
+    let remaining = DECAY - get_i(&fields.nbt, "bmTicks").clamp(0, DECAY - 1);
+    if schedule(host, level, pos, remaining) {
+        fields.nbt.remove(&java("bmTicks"));
     }
-    let Some(state) = level.block_state(&*host, pos) else { return };
-    let leaking = state.property(&host.block_states(), "spectral") == Ok(Some("leaking"));
-    if !leaking {
-        if let Some(next) = host.block_state_id("bloodmagic:spectral[spectral=leaking]") {
-            set_i(&mut fields.nbt, "bmTicks", 0);
-            let _ = level.set_block(host, pos, next, BlockUpdateFlags::from_bits_retain(3));
+}
+
+pub fn scheduled_tick(level: &mut dyn LevelWriteHost, block: BlockKey, pos: Pos, state: BlockState) {
+    let Some(leaking) = level.block_state_id("bloodmagic:spectral[spectral=leaking]") else { return };
+    if state != leaking {
+        if level.set_block(pos, leaking, BlockUpdateFlags::from_bits_retain(3)) {
+            level.schedule_block_tick(pos, block, DECAY);
         }
         return;
     }
-    // TileSpectral.revertToFluid (nothing stored: the spectral block stays, as Java's).
-    let stored = get_s(&fields.nbt, "bmBlock");
-    if let Some(back) = (!stored.is_empty()).then(|| host.block_state_id(&stored)).flatten() {
-        let _ = level.set_block(host, pos, back, BlockUpdateFlags::from_bits_retain(3));
+
+    let Some(data) = level.block_entity(pos).and_then(|entity| level.block_entity_data(entity)) else { return };
+    let saved = get_s(&data, "bmBlock");
+    // Also accept the experimental block name written by the interim candidate.
+    let stored = saved.strip_prefix("bloodmagic:life_essence_block")
+        .filter(|suffix| suffix.is_empty() || suffix.starts_with('['))
+        .map(|suffix| format!("bloodmagic:life_essence_fluid{suffix}"))
+        .unwrap_or(saved);
+    if let Some(back) = level.block_state_id(&stored) {
+        level.set_block(pos, back, BlockUpdateFlags::from_bits_retain(3));
     }
 }

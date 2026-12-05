@@ -170,8 +170,9 @@ struct HoldingMenu;
 struct HoldingPayload;
 /// The filter screen's buttons.
 struct FilterPayload;
+struct ReadoutPayload;
 /// BlockSpectral and TileSpectral.
-struct SpectralPart;
+struct SpectralPart(BlockKey);
 /// ItemRitualReader (the Ritual Tinkerer).
 struct TinkererItem;
 /// PotionSoftFall, PotionFireFuse and PotionSacrificialLamb (their ticks run in the entity's: see `effects.rs`).
@@ -466,10 +467,12 @@ impl Hooks for Mod {
             let mut reg = payloads.registrar("1");
             reg.play_to_server(PayloadId(holding::CHANNEL.into()), std::sync::Arc::new(HoldingPayload));
             reg.play_to_server(PayloadId(routing::FILTER_CHANNEL.into()), std::sync::Arc::new(FilterPayload));
+            reg.optional().play_to_client(PayloadId(sigils::READOUT_CHANNEL.into()), Some(std::sync::Arc::new(ReadoutPayload)));
         }
         // The Sigil of Suppression's spectral block.
         let spectral = r.block_entity_type("spectral").blocks(&["spectral"]).build();
-        r.block_entity_part(&spectral, SpectralPart).expect("bloodmagic:spectral is a native block entity type");
+        let spectral_block = r.block_key(spectral::SPECTRAL);
+        r.block_entity_part(&spectral, SpectralPart(spectral_block)).expect("bloodmagic:spectral is a native block entity type");
         let light = r.block_key(bloodlight::LIGHT);
         r.block_part(light, BloodLightPart);
         for id in PILLAR_CAPS {
@@ -1743,6 +1746,12 @@ impl ItemPart for InscriptionTool {
     }
 }
 
+impl IPayloadHandler for ReadoutPayload {
+    fn handle(&self, payload: PayloadBytes, cx: &mut dyn IPayloadContext) -> Result<(), PayloadHandleError> {
+        sigils::receive_readout(cx, &payload.0)
+    }
+}
+
 impl IPayloadHandler for FilterPayload {
     fn handle(&self, payload: PayloadBytes, cx: &mut dyn IPayloadContext) -> Result<(), PayloadHandleError> {
         if let Ok(player) = cx.player() {
@@ -1944,7 +1953,12 @@ impl MenuPart for HoldingMenu {
 }
 
 #[mod_api::sunrise_part]
-impl BlockPart for SpectralPart {}
+impl BlockPart for SpectralPart {
+    fn tick_block(&self, level: &mut dyn LevelWriteHost, event: &mut TickBlockEvent) -> Flow {
+        spectral::scheduled_tick(level, self.0, [event.pos.x, event.pos.y, event.pos.z], event.state);
+        Flow::Cancel
+    }
+}
 
 #[mod_api::sunrise_part]
 impl BlockEntityPart for SpectralPart {
@@ -1953,7 +1967,9 @@ impl BlockEntityPart for SpectralPart {
     }
 
     fn block_entity_tick(&self, event: &mut BlockEntityTickEvent<'_>) {
-        tick_on_fields(&mut event.subject, spectral::tick);
+        if event.subject.with_view(|view| spectral::has_legacy_timer(view.nbt())) == Some(true) {
+            tick_on_fields(&mut event.subject, spectral::migrate_timer);
+        }
     }
 }
 
